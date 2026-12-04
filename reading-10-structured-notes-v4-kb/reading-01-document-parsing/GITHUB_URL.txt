@@ -1,2 +1,0 @@
-https://github.com/ffjjc/bohrium-challenge-skills/tree/main/reading-01-document-parsing
-SKILL.md
