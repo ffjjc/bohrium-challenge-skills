@@ -1,0 +1,266 @@
+{
+ "schema": "sciplish/causal-lexicon/v1",
+ "note": "class: 1 strong causal, 2 weak causal, 3 association",
+ "entries": [
+  {
+   "phrase": "cause",
+   "class": 1,
+   "note": "direct causation"
+  },
+  {
+   "phrase": "causes",
+   "class": 1,
+   "note": "direct causation"
+  },
+  {
+   "phrase": "caused",
+   "class": 1,
+   "note": "direct causation"
+  },
+  {
+   "phrase": "causing",
+   "class": 1,
+   "note": "direct causation"
+  },
+  {
+   "phrase": "drive",
+   "class": 1,
+   "note": "direct causation"
+  },
+  {
+   "phrase": "drives",
+   "class": 1,
+   "note": "direct causation"
+  },
+  {
+   "phrase": "drove",
+   "class": 1,
+   "note": "direct causation"
+  },
+  {
+   "phrase": "driven by",
+   "class": 1,
+   "note": "direct causation"
+  },
+  {
+   "phrase": "lead to",
+   "class": 1,
+   "note": "direct causation"
+  },
+  {
+   "phrase": "leads to",
+   "class": 1,
+   "note": "direct causation"
+  },
+  {
+   "phrase": "led to",
+   "class": 1,
+   "note": "direct causation"
+  },
+  {
+   "phrase": "result in",
+   "class": 1,
+   "note": "direct causation"
+  },
+  {
+   "phrase": "results in",
+   "class": 1,
+   "note": "direct causation"
+  },
+  {
+   "phrase": "resulted in",
+   "class": 1,
+   "note": "direct causation"
+  },
+  {
+   "phrase": "induce",
+   "class": 1,
+   "note": "direct causation"
+  },
+  {
+   "phrase": "induces",
+   "class": 1,
+   "note": "direct causation"
+  },
+  {
+   "phrase": "induced",
+   "class": 1,
+   "note": "direct causation"
+  },
+  {
+   "phrase": "trigger",
+   "class": 1,
+   "note": "direct causation"
+  },
+  {
+   "phrase": "triggers",
+   "class": 1,
+   "note": "direct causation"
+  },
+  {
+   "phrase": "triggered",
+   "class": 1,
+   "note": "direct causation"
+  },
+  {
+   "phrase": "promote",
+   "class": 1,
+   "note": "direct causation"
+  },
+  {
+   "phrase": "promotes",
+   "class": 1,
+   "note": "direct causation"
+  },
+  {
+   "phrase": "promoted",
+   "class": 1,
+   "note": "direct causation"
+  },
+  {
+   "phrase": "contribute to",
+   "class": 2,
+   "note": "partial causation"
+  },
+  {
+   "phrase": "contributes to",
+   "class": 2,
+   "note": "partial causation"
+  },
+  {
+   "phrase": "contributed to",
+   "class": 2,
+   "note": "partial causation"
+  },
+  {
+   "phrase": "facilitate",
+   "class": 2,
+   "note": "partial causation"
+  },
+  {
+   "phrase": "facilitates",
+   "class": 2,
+   "note": "partial causation"
+  },
+  {
+   "phrase": "facilitated",
+   "class": 2,
+   "note": "partial causation"
+  },
+  {
+   "phrase": "modulate",
+   "class": 2,
+   "note": "partial causation"
+  },
+  {
+   "phrase": "modulates",
+   "class": 2,
+   "note": "partial causation"
+  },
+  {
+   "phrase": "modulated",
+   "class": 2,
+   "note": "partial causation"
+  },
+  {
+   "phrase": "associate with",
+   "class": 3,
+   "note": "association"
+  },
+  {
+   "phrase": "associates with",
+   "class": 3,
+   "note": "association"
+  },
+  {
+   "phrase": "associated with",
+   "class": 3,
+   "note": "association"
+  },
+  {
+   "phrase": "correlate with",
+   "class": 3,
+   "note": "association"
+  },
+  {
+   "phrase": "correlates with",
+   "class": 3,
+   "note": "association"
+  },
+  {
+   "phrase": "correlated with",
+   "class": 3,
+   "note": "association"
+  },
+  {
+   "phrase": "co-occur with",
+   "class": 3,
+   "note": "association"
+  },
+  {
+   "phrase": "co-occurs with",
+   "class": 3,
+   "note": "association"
+  },
+  {
+   "phrase": "linked to",
+   "class": 3,
+   "note": "association"
+  },
+  {
+   "phrase": "related to",
+   "class": 3,
+   "note": "association"
+  },
+  {
+   "phrase": "accompanied by",
+   "class": 3,
+   "note": "association"
+  },
+  {
+   "phrase": "导致",
+   "class": 1,
+   "note": "direct causation"
+  },
+  {
+   "phrase": "引起",
+   "class": 1,
+   "note": "direct causation"
+  },
+  {
+   "phrase": "造成",
+   "class": 1,
+   "note": "direct causation"
+  },
+  {
+   "phrase": "促使",
+   "class": 1,
+   "note": "direct causation"
+  },
+  {
+   "phrase": "促进",
+   "class": 1,
+   "note": "direct causation"
+  },
+  {
+   "phrase": "有助于",
+   "class": 2,
+   "note": "partial causation"
+  },
+  {
+   "phrase": "伴随",
+   "class": 3,
+   "note": "association"
+  },
+  {
+   "phrase": "相关",
+   "class": 3,
+   "note": "association"
+  },
+  {
+   "phrase": "关联",
+   "class": 3,
+   "note": "association"
+  }
+ ]
+}

@@ -1,0 +1,378 @@
+{
+ "schema": "sciplish/hedge-lexicon/v1",
+ "note": "level: 0 speculation, 1 suggestion, 2 observation, 3 demonstration, 4 proof",
+ "entries": [
+  {
+   "phrase": "it is possible",
+   "level": 0
+  },
+  {
+   "phrase": "it remains possible",
+   "level": 0
+  },
+  {
+   "phrase": "may",
+   "level": 0
+  },
+  {
+   "phrase": "might",
+   "level": 0
+  },
+  {
+   "phrase": "could",
+   "level": 0
+  },
+  {
+   "phrase": "possibly",
+   "level": 0
+  },
+  {
+   "phrase": "perhaps",
+   "level": 0
+  },
+  {
+   "phrase": "maybe",
+   "level": 0
+  },
+  {
+   "phrase": "presumably",
+   "level": 0
+  },
+  {
+   "phrase": "potentially",
+   "level": 0
+  },
+  {
+   "phrase": "putative",
+   "level": 0
+  },
+  {
+   "phrase": "appears to",
+   "level": 1
+  },
+  {
+   "phrase": "appear to",
+   "level": 1
+  },
+  {
+   "phrase": "appeared to",
+   "level": 1
+  },
+  {
+   "phrase": "seems to",
+   "level": 1
+  },
+  {
+   "phrase": "seem to",
+   "level": 1
+  },
+  {
+   "phrase": "seemed to",
+   "level": 1
+  },
+  {
+   "phrase": "is likely to",
+   "level": 1
+  },
+  {
+   "phrase": "are likely to",
+   "level": 1
+  },
+  {
+   "phrase": "likely",
+   "level": 1
+  },
+  {
+   "phrase": "unlikely",
+   "level": 1
+  },
+  {
+   "phrase": "tends to",
+   "level": 1
+  },
+  {
+   "phrase": "tend to",
+   "level": 1
+  },
+  {
+   "phrase": "tended to",
+   "level": 1
+  },
+  {
+   "phrase": "suggest",
+   "level": 1
+  },
+  {
+   "phrase": "suggests",
+   "level": 1
+  },
+  {
+   "phrase": "suggested",
+   "level": 1
+  },
+  {
+   "phrase": "suggesting",
+   "level": 1
+  },
+  {
+   "phrase": "indicate",
+   "level": 1
+  },
+  {
+   "phrase": "indicates",
+   "level": 1
+  },
+  {
+   "phrase": "indicated",
+   "level": 1
+  },
+  {
+   "phrase": "indicating",
+   "level": 1
+  },
+  {
+   "phrase": "imply",
+   "level": 1
+  },
+  {
+   "phrase": "implies",
+   "level": 1
+  },
+  {
+   "phrase": "implied",
+   "level": 1
+  },
+  {
+   "phrase": "show",
+   "level": 2
+  },
+  {
+   "phrase": "shows",
+   "level": 2
+  },
+  {
+   "phrase": "showed",
+   "level": 2
+  },
+  {
+   "phrase": "shown",
+   "level": 2
+  },
+  {
+   "phrase": "showing",
+   "level": 2
+  },
+  {
+   "phrase": "observe",
+   "level": 2
+  },
+  {
+   "phrase": "observes",
+   "level": 2
+  },
+  {
+   "phrase": "observed",
+   "level": 2
+  },
+  {
+   "phrase": "observing",
+   "level": 2
+  },
+  {
+   "phrase": "find",
+   "level": 2
+  },
+  {
+   "phrase": "finds",
+   "level": 2
+  },
+  {
+   "phrase": "found",
+   "level": 2
+  },
+  {
+   "phrase": "detect",
+   "level": 2
+  },
+  {
+   "phrase": "detects",
+   "level": 2
+  },
+  {
+   "phrase": "detected",
+   "level": 2
+  },
+  {
+   "phrase": "report",
+   "level": 2
+  },
+  {
+   "phrase": "reports",
+   "level": 2
+  },
+  {
+   "phrase": "reported",
+   "level": 2
+  },
+  {
+   "phrase": "we report",
+   "level": 2
+  },
+  {
+   "phrase": "demonstrate",
+   "level": 3
+  },
+  {
+   "phrase": "demonstrates",
+   "level": 3
+  },
+  {
+   "phrase": "demonstrated",
+   "level": 3
+  },
+  {
+   "phrase": "demonstrating",
+   "level": 3
+  },
+  {
+   "phrase": "establish",
+   "level": 3
+  },
+  {
+   "phrase": "establishes",
+   "level": 3
+  },
+  {
+   "phrase": "established",
+   "level": 3
+  },
+  {
+   "phrase": "confirm",
+   "level": 3
+  },
+  {
+   "phrase": "confirms",
+   "level": 3
+  },
+  {
+   "phrase": "confirmed",
+   "level": 3
+  },
+  {
+   "phrase": "corroborate",
+   "level": 3
+  },
+  {
+   "phrase": "corroborates",
+   "level": 3
+  },
+  {
+   "phrase": "corroborated",
+   "level": 3
+  },
+  {
+   "phrase": "prove",
+   "level": 4
+  },
+  {
+   "phrase": "proves",
+   "level": 4
+  },
+  {
+   "phrase": "proved",
+   "level": 4
+  },
+  {
+   "phrase": "proven",
+   "level": 4
+  },
+  {
+   "phrase": "definitively",
+   "level": 4
+  },
+  {
+   "phrase": "unambiguously",
+   "level": 4
+  },
+  {
+   "phrase": "conclusively",
+   "level": 4
+  },
+  {
+   "phrase": "可能",
+   "level": 0
+  },
+  {
+   "phrase": "或许",
+   "level": 0
+  },
+  {
+   "phrase": "也许",
+   "level": 0
+  },
+  {
+   "phrase": "或可",
+   "level": 0
+  },
+  {
+   "phrase": "似乎",
+   "level": 1
+  },
+  {
+   "phrase": "提示",
+   "level": 1
+  },
+  {
+   "phrase": "倾向于",
+   "level": 1
+  },
+  {
+   "phrase": "有望",
+   "level": 1
+  },
+  {
+   "phrase": "表明",
+   "level": 2
+  },
+  {
+   "phrase": "显示",
+   "level": 2
+  },
+  {
+   "phrase": "观察到",
+   "level": 2
+  },
+  {
+   "phrase": "发现",
+   "level": 2
+  },
+  {
+   "phrase": "报道",
+   "level": 2
+  },
+  {
+   "phrase": "证实",
+   "level": 3
+  },
+  {
+   "phrase": "确定",
+   "level": 3
+  },
+  {
+   "phrase": "验证",
+   "level": 3
+  },
+  {
+   "phrase": "证明",
+   "level": 4
+  },
+  {
+   "phrase": "确凿",
+   "level": 4
+  },
+  {
+   "phrase": "无疑",
+   "level": 4
+  }
+ ]
+}
