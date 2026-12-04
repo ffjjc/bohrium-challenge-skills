@@ -10,7 +10,7 @@ description: 双通道学术润色：确定性规则通道与模型改写通道�
 - 确定性通道（`autofix`）：主谓一致、情态动词后接原形、冠词、重复词、标点间距。零模型请求，秒级。
 - 模型通道（`edits.json`）：句级改写，用于需要判断的清晰度、连贯与语域问题。
 - 两条通道的产物都经过同一组不变量校验；改动越界即回滚原文，并在记录里留下原因。
-- 基准（`bench/run.py`）：9 条合成句子，含 3 类"必须不动"的陷阱，直接在包内可跑，输出修正率、守恒率与过度修改率。
+- 基准（`polish.py bench`）：9 条合成句子，含 3 类"必须不动"的陷阱，直接在包内可跑，输出修正率、守恒率与过度修改率。
 
 ## 何时使用
 
@@ -124,7 +124,7 @@ It is possible that surface charge may play a role in ion rejection.
 | `scripts/verify.py` | 不变量校验与回滚 |
 | `scripts/extract.py` | DOCX/PDF/LaTeX/表格读取 |
 | `scripts/compose.py`、`assemble.py`、`report.py`、`selfcheck.py` | 记录、契约装配、报告、自检 |
-| `bench/` | 可复跑基准 |
+| `polish.py bench` | 可复跑基准（内置 9 条句子） |
 | `references/` | 守恒规则、情态阶梯、方法说明 |
 
 ## 边界
