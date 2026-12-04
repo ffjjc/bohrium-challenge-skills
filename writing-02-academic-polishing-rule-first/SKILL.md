@@ -103,10 +103,11 @@ python3 "$SKILL_DIR/scripts/run_all.py" --case /input/case.json --task /input/ta
 
 ## 最小示例（合成，仅示意接口）
 
-输入 `case.json`：`{"case_id": "DEMO-1", "text": "Graphene oxide membranes was prepared. The flux reached 92.4% at 1 bar."}`
-
 ```bash
-python3 "$SKILL_DIR/scripts/run_all.py" --case demo/case.json --work /tmp/demo --publish /tmp/demo/out
+mkdir -p /tmp/demo
+printf '%s\n' 'Graphene oxide membranes was prepared. The flux reached 92.4% at 1 bar.' > /tmp/demo/manuscript.md
+printf '%s\n' '{"case_id": "DEMO-1", "materials": ["manuscript.md"]}' > /tmp/demo/case.json
+python3 "$SKILL_DIR/scripts/run_all.py" --case /tmp/demo/case.json --work /tmp/demo/work --publish /tmp/demo/out
 ```
 
 示意输出（非真实案例）：`manuscript.md` 为 `Graphene oxide membranes were prepared. The flux reached 92.4% at 1 bar.`；`changes.csv` 一行，类型 `grammar_agreement`，规则 `SVA-PLURAL`；`selfcheck.json` 的 `status` 为 `pass`。
