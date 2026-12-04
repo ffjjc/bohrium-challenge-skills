@@ -1,0 +1,10 @@
+{
+  "case_id": "example-01",
+  "task": "Produce atomic scientific claims with verbatim evidence for the supplied passage.",
+  "materials": [
+    {"id": "S1", "path": "passage.txt", "title": "Example passage (synthetic, for interface testing only)"}
+  ],
+  "output_contract": {
+    "fields": ["case_id", "status", "sources", "claims", "uncertainty"]
+  }
+}
