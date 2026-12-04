@@ -1,0 +1,112 @@
+{
+ "rows": [
+  {
+   "doc": "P1-attention",
+   "edit": "BASE",
+   "findings": 0,
+   "codes": []
+  },
+  {
+   "doc": "P1-attention",
+   "edit": "R1",
+   "findings": 0,
+   "codes": []
+  },
+  {
+   "doc": "P1-attention",
+   "edit": "R2",
+   "findings": 0,
+   "codes": []
+  },
+  {
+   "doc": "P1-attention",
+   "edit": "R3",
+   "findings": 0,
+   "codes": []
+  },
+  {
+   "doc": "P1-attention",
+   "edit": "R4",
+   "findings": 0,
+   "codes": []
+  },
+  {
+   "doc": "P1-attention",
+   "edit": "R5",
+   "findings": 0,
+   "codes": []
+  },
+  {
+   "doc": "S2-mech",
+   "edit": "BASE",
+   "findings": 0,
+   "codes": []
+  },
+  {
+   "doc": "S2-mech",
+   "edit": "R1",
+   "findings": 0,
+   "codes": []
+  },
+  {
+   "doc": "S2-mech",
+   "edit": "R2",
+   "findings": 0,
+   "codes": []
+  },
+  {
+   "doc": "S2-mech",
+   "edit": "R3",
+   "findings": 0,
+   "codes": []
+  },
+  {
+   "doc": "S2-mech",
+   "edit": "R4",
+   "findings": 0,
+   "codes": []
+  },
+  {
+   "doc": "S2-mech",
+   "edit": "R5",
+   "findings": 0,
+   "codes": []
+  },
+  {
+   "doc": "S3-biomed",
+   "edit": "BASE",
+   "findings": 0,
+   "codes": []
+  },
+  {
+   "doc": "S3-biomed",
+   "edit": "R1",
+   "findings": 0,
+   "codes": []
+  },
+  {
+   "doc": "S3-biomed",
+   "edit": "R2",
+   "findings": 0,
+   "codes": []
+  },
+  {
+   "doc": "S3-biomed",
+   "edit": "R3",
+   "findings": 0,
+   "codes": []
+  },
+  {
+   "doc": "S3-biomed",
+   "edit": "R4",
+   "findings": 0,
+   "codes": []
+  },
+  {
+   "doc": "S3-biomed",
+   "edit": "R5",
+   "findings": 0,
+   "codes": []
+  }
+ ]
+}

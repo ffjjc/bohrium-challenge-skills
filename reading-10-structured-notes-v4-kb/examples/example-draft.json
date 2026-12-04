@@ -1,0 +1,534 @@
+{
+  "case_id": "dev-p1-attention",
+  "paper": {
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Lukasz Kaiser, Illia Polosukhin",
+    "year": 2017,
+    "venue": "NeurIPS 2017 (arXiv:1706.03762)",
+    "doi": ""
+  },
+  "notes": [
+    {
+      "id": "n01",
+      "section": "s2",
+      "kind": "claim",
+      "claim": "提出完全基于注意力机制的 Transformer，去掉循环与卷积",
+      "state": "reported",
+      "evidence": [
+        {
+          "block": "p1.b7",
+          "quote": "We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely."
+        }
+      ]
+    },
+    {
+      "id": "n02",
+      "section": "s2",
+      "kind": "result",
+      "claim": "在 WMT 2014 English-German 上取得 28.4 BLEU，比已有最好结果（含 ensemble）高出 2 BLEU 以上",
+      "state": "reported",
+      "numbers": [
+        28.4,
+        2
+      ],
+      "evidence": [
+        {
+          "block": "p1.b7",
+          "quote": "Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task, improving over the existing best results, including ensembles, by over 2 BLEU."
+        }
+      ]
+    },
+    {
+      "id": "n03",
+      "section": "s2",
+      "kind": "result",
+      "claim": "English-French 上以单模型取得 41.8 BLEU，训练 3.5 days，训练成本远低于此前最好模型",
+      "state": "reported",
+      "numbers": [
+        41.8,
+        3.5
+      ],
+      "evidence": [
+        {
+          "block": "p1.b8",
+          "quote": "On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.8 after training for 3.5 days on eight GPUs, a small fraction of the training costs of the best models from the literature."
+        }
+      ]
+    },
+    {
+      "id": "n04",
+      "section": "s4",
+      "kind": "claim",
+      "claim": "作者主张该架构显著提升并行度，训练时间远少于此前模型即可达到当时最好的翻译质量",
+      "state": "reported",
+      "evidence": [
+        {
+          "block": "p2.b5",
+          "quote": "The Transformer allows for significantly more parallelization and can reach a new state of the art in translation quality after being trained for as little as twelve hours on eight P100 GPUs."
+        }
+      ]
+    },
+    {
+      "id": "n05",
+      "section": "s5",
+      "kind": "background",
+      "claim": "卷积类模型关联任意两个位置的运算数随距离增长：ConvS2S 线性、ByteNet 对数",
+      "state": "reported",
+      "evidence": [
+        {
+          "block": "p2.b7",
+          "quote": "In these models, the number of operations required to relate signals from two arbitrary input or output positions grows in the distance between positions, linearly for ConvS2S and logarithmically for ByteNet."
+        }
+      ]
+    },
+    {
+      "id": "n06",
+      "section": "s6",
+      "kind": "method",
+      "claim": "沿用编码器—解码器结构：编码器把符号序列映射为连续表示，解码器按其自回归方式逐元素生成输出",
+      "state": "reported",
+      "evidence": [
+        {
+          "block": "p2.b11",
+          "quote": "Most competitive neural sequence transduction models have an encoder-decoder structure [5, 2, 35]. Here, the encoder maps an input sequence of symbol representations (x1 , ..., xn ) to a sequence of continuous representations"
+        }
+      ]
+    },
+    {
+      "id": "n07",
+      "section": "s7",
+      "kind": "method",
+      "claim": "编码器由 N = 6 个相同层堆叠，每层含两个子层；为使残差连接成立，所有子层与嵌入层输出维度统一为 512",
+      "state": "reported",
+      "numbers": [
+        6,
+        512
+      ],
+      "evidence": [
+        {
+          "block": "p3.b4",
+          "quote": "Encoder: The encoder is composed of a stack of N = 6 identical layers. Each layer has two sub-layers."
+        },
+        {
+          "block": "p3.b4",
+          "quote": "To facilitate these residual connections, all sub-layers in the model, as well as the embedding layers, produce outputs of dimension dmodel = 512."
+        }
+      ]
+    },
+    {
+      "id": "n08",
+      "section": "s9",
+      "kind": "method",
+      "claim": "缩放点积注意力对 query 与所有 key 求点积、除以维度的平方根后过 softmax 得权重；作者怀疑维度较大时点积过大会把 softmax 推入梯度极小的区域，因此做缩放",
+      "state": "reported",
+      "evidence": [
+        {
+          "block": "p4.b6",
+          "quote": "We compute the dot products of the query with all keys, divide each by dk , and apply a softmax function to obtain the weights on the values."
+        },
+        {
+          "block": "p4.b9",
+          "quote": "We suspect that for large values of dk , the dot products grow large in magnitude, pushing the softmax function into regions where it has extremely small gradients 4 ."
+        }
+      ]
+    },
+    {
+      "id": "n09",
+      "section": "s10",
+      "kind": "method",
+      "claim": "多头注意力使用 h = 8 个头，每头维度 dk = dv = 64；由于每头维度降低，总计算开销与全维单头注意力相当",
+      "state": "reported",
+      "numbers": [
+        8,
+        64
+      ],
+      "evidence": [
+        {
+          "block": "p5.b5",
+          "quote": "In this work we employ h = 8 parallel attention layers, or heads. For each of these we use dk = dv = dmodel /h = 64."
+        },
+        {
+          "block": "p5.b5",
+          "quote": "Due to the reduced dimension of each head, the total computational cost is similar to that of single-head attention with full dimensionality."
+        }
+      ]
+    },
+    {
+      "id": "n10",
+      "section": "s11",
+      "kind": "method",
+      "claim": "文中指出多头注意力在模型里有三处不同用法（原文随后逐条列出）",
+      "state": "reported",
+      "evidence": [
+        {
+          "block": "p5.b7",
+          "quote": "The Transformer uses multi-head attention in three different ways:"
+        }
+      ]
+    },
+    {
+      "id": "n11",
+      "section": "s12",
+      "kind": "method",
+      "claim": "每个编码器/解码器层还含逐位置的前馈网络：两层线性变换夹一个 ReLU，输入输出维度 512、内层维度 2048",
+      "state": "reported",
+      "numbers": [
+        512,
+        2048
+      ],
+      "evidence": [
+        {
+          "block": "p5.b12",
+          "quote": "In addition to attention sub-layers, each of the layers in our encoder and decoder contains a fully connected feed-forward network, which is applied to each position separately and identically. This consists of two linear transformations with a ReLU activation in between."
+        },
+        {
+          "block": "p5.b14",
+          "quote": "The dimensionality of input and output is dmodel = 512, and the inner-layer has dimensionality df f = 2048."
+        }
+      ]
+    },
+    {
+      "id": "n12",
+      "section": "s13",
+      "kind": "method",
+      "claim": "用学习式嵌入把输入与输出 token 映射为 dmodel 维向量，解码器输出再经线性变换与 softmax 得到下一 token 的概率",
+      "state": "reported",
+      "evidence": [
+        {
+          "block": "p5.b16",
+          "quote": "Similarly to other sequence transduction models, we use learned embeddings to convert the input tokens and output tokens to vectors of dimension dmodel . We also use the usual learned linear transformation and softmax function to convert the decoder output to predicted next-token probabilities."
+        }
+      ]
+    },
+    {
+      "id": "n13",
+      "section": "s14",
+      "kind": "claim",
+      "claim": "作者选择正弦位置编码的理由是它可能允许模型外推到训练时未见过的更长序列",
+      "state": "author_interpretation",
+      "reason": "原文给出的是可能性论证（may allow），未提供外推实验数据",
+      "evidence": [
+        {
+          "block": "p6.b9",
+          "quote": "We chose the sinusoidal version because it may allow the model to extrapolate to sequence lengths longer than the ones encountered during training."
+        }
+      ]
+    },
+    {
+      "id": "n14",
+      "section": "s17",
+      "kind": "method",
+      "claim": "WMT 2014 English-German 约 4.5 million 句对，byte-pair 编码词表约 37000 tokens，每批约 25000 source tokens",
+      "state": "reported",
+      "numbers": [
+        4.5,
+        37000,
+        25000
+      ],
+      "evidence": [
+        {
+          "block": "p7.b7",
+          "quote": "We trained on the standard WMT 2014 English-German dataset consisting of about 4.5 million sentence pairs."
+        },
+        {
+          "block": "p7.b7",
+          "quote": "Sentences were encoded using byte-pair encoding [3], which has a shared sourcetarget vocabulary of about 37000 tokens."
+        },
+        {
+          "block": "p7.b7",
+          "quote": "Each training batch contained a set of sentence pairs containing approximately 25000 source tokens and 25000 target tokens."
+        }
+      ]
+    },
+    {
+      "id": "n15",
+      "section": "s18",
+      "kind": "method",
+      "claim": "训练在单机 8 块 NVIDIA P100 上进行；base 模型训练 100,000 steps（12 hours），big 模型 300,000 steps（3.5 days）",
+      "state": "reported",
+      "numbers": [
+        8,
+        100000,
+        12,
+        300000,
+        3.5
+      ],
+      "evidence": [
+        {
+          "block": "p7.b9",
+          "quote": "We trained our models on one machine with 8 NVIDIA P100 GPUs."
+        },
+        {
+          "block": "p7.b9",
+          "quote": "We trained the base models for a total of 100,000 steps or 12 hours."
+        },
+        {
+          "block": "p7.b9",
+          "quote": "The big models were trained for 300,000 steps (3.5 days)."
+        }
+      ]
+    },
+    {
+      "id": "n16",
+      "section": "s19",
+      "kind": "method",
+      "claim": "优化器为 Adam，β1 = 0.9、β2 = 0.98、ε = 10-9",
+      "state": "reported",
+      "numbers": [
+        0.9,
+        0.98
+      ],
+      "evidence": [
+        {
+          "block": "p7.b11",
+          "quote": "We used the Adam optimizer [20] with β1 = 0.9, β2 = 0.98 and ϵ = 10-9 ."
+        }
+      ]
+    },
+    {
+      "id": "n17",
+      "section": "s20",
+      "kind": "method",
+      "claim": "采用 0.1 的 label smoothing；作者报告它降低 perplexity 但提升 accuracy 与 BLEU",
+      "state": "reported",
+      "numbers": [
+        0.1
+      ],
+      "evidence": [
+        {
+          "block": "p8.b5",
+          "quote": "Label Smoothing During training, we employed label smoothing of value ϵls = 0.1 [36]. This hurts perplexity, as the model learns to be more unsure, but improves accuracy and BLEU score."
+        }
+      ]
+    },
+    {
+      "id": "n18",
+      "section": "s22",
+      "kind": "result",
+      "claim": "big 模型在 English-German 上取得 28.4 BLEU，比此前报告的最好模型（含 ensemble）高 2.0 BLEU 以上；训练 3.5 days、8 块 P100",
+      "state": "reported",
+      "numbers": [
+        28.4,
+        2.0,
+        3.5,
+        8
+      ],
+      "evidence": [
+        {
+          "block": "p8.b8",
+          "quote": "On the WMT 2014 English-to-German translation task, the big transformer model (Transformer (big) in Table 2) outperforms the best previously reported models (including ensembles) by more than 2.0 BLEU, establishing a new state-of-the-art BLEU score of 28.4."
+        },
+        {
+          "block": "p8.b8",
+          "quote": "Training took 3.5 days on 8 P100 GPUs."
+        }
+      ]
+    },
+    {
+      "id": "n19",
+      "section": "s22",
+      "kind": "result",
+      "claim": "English-French 上 big 模型取得 41.0 BLEU，训练成本不足此前 state-of-the-art 模型的四分之一",
+      "state": "reported",
+      "numbers": [
+        41.0
+      ],
+      "evidence": [
+        {
+          "block": "p8.b9",
+          "quote": "On the WMT 2014 English-to-French translation task, our big model achieves a BLEU score of 41.0, outperforming all of the previously published single models, at less than 1/4 the training cost of the previous state-of-the-art model."
+        }
+      ]
+    },
+    {
+      "id": "n20",
+      "section": "s23",
+      "kind": "result",
+      "claim": "单头注意力比最佳设置差 0.9 BLEU，注意力头过多同样使质量下降",
+      "state": "reported",
+      "numbers": [
+        0.9
+      ],
+      "evidence": [
+        {
+          "block": "p9.b5",
+          "quote": "While single-head attention is 0.9 BLEU worse than the best setting, quality also drops off with too many heads."
+        }
+      ]
+    },
+    {
+      "id": "n21",
+      "section": "s23",
+      "kind": "result",
+      "claim": "用学习式位置嵌入替换正弦编码后，结果与 base 模型几乎一致",
+      "state": "reported",
+      "evidence": [
+        {
+          "block": "p9.b5",
+          "quote": "In row (E) we replace our sinusoidal positional encoding with learned positional embeddings [9], and observe nearly identical results to the base model."
+        }
+      ]
+    },
+    {
+      "id": "n22",
+      "section": "s24",
+      "kind": "method",
+      "claim": "成分句法分析使用 4 层、dmodel = 1024 的模型，WSJ 训练集约 40K 句；半监督设置另用约 17M 句外部语料",
+      "state": "reported",
+      "numbers": [
+        4,
+        1024,
+        40,
+        17
+      ],
+      "evidence": [
+        {
+          "block": "p9.b7",
+          "quote": "We trained a 4-layer transformer with dmodel = 1024 on the Wall Street Journal (WSJ) portion of the Penn Treebank [25], about 40K training sentences."
+        },
+        {
+          "block": "p9.b7",
+          "quote": "We also trained it in a semi-supervised setting, using the larger high-confidence and BerkleyParser corpora from with approximately 17M sentences [37]."
+        }
+      ]
+    },
+    {
+      "id": "n23",
+      "section": "s24",
+      "kind": "result",
+      "claim": "仅用 WSJ 40K 句训练时，Transformer 仍优于 Berkeley Parser",
+      "state": "reported",
+      "numbers": [
+        40
+      ],
+      "evidence": [
+        {
+          "block": "p10.b6",
+          "quote": "In contrast to RNN sequence-to-sequence models [37], the Transformer outperforms the Berkeley-Parser [29] even when training only on the WSJ training set of 40K sentences."
+        }
+      ]
+    },
+    {
+      "id": "n24",
+      "section": "s15",
+      "kind": "claim",
+      "claim": "自注意力层以常数级顺序操作连接所有位置，循环层则需 O(n) 顺序操作",
+      "state": "reported",
+      "evidence": [
+        {
+          "block": "p6.b13",
+          "quote": "As noted in Table 1, a self-attention layer connects all positions with a constant number of sequentially executed operations, whereas a recurrent layer requires O(n) sequential operations."
+        }
+      ]
+    },
+    {
+      "id": "n25",
+      "section": "s25",
+      "kind": "claim",
+      "claim": "结论：提出首个完全基于注意力的序列转换模型，用多头自注意力替代最常用的循环层",
+      "state": "reported",
+      "evidence": [
+        {
+          "block": "p10.b8",
+          "quote": "In this work, we presented the Transformer, the first sequence transduction model based entirely on attention, replacing the recurrent layers most commonly used in encoder-decoder architectures with multi-headed self-attention."
+        }
+      ]
+    },
+    {
+      "id": "n26",
+      "section": "s25",
+      "kind": "claim",
+      "claim": "结论：翻译任务上该架构的训练速度显著快于基于循环或卷积的结构",
+      "state": "reported",
+      "evidence": [
+        {
+          "block": "p10.b9",
+          "quote": "For translation tasks, the Transformer can be trained significantly faster than architectures based on recurrent or convolutional layers."
+        }
+      ]
+    },
+    {
+      "id": "n27",
+      "section": "s25",
+      "kind": "result",
+      "claim": "结论：在两个 WMT 2014 翻译任务上都取得了新的 state of the art",
+      "state": "reported",
+      "evidence": [
+        {
+          "block": "p10.b9",
+          "quote": "On both WMT 2014 English-to-German and WMT 2014 English-to-French translation tasks, we achieve a new state of the art."
+        }
+      ]
+    }
+  ],
+  "card": {
+    "question": "能否完全去掉循环与卷积、仅用注意力机制完成序列转换，并在翻译质量与训练并行度上同时优于循环/卷积模型？",
+    "data": "WMT 2014 English-German（约 4.5 million 句对）、WMT 2014 English-French（36M 句）、WSJ 部分 Penn Treebank（约 40K 句，半监督设置另用约 17M 句外部语料）",
+    "method": "编码器—解码器各 6 层；多头自注意力 h = 8、dk = dv = 64；dmodel = 512、dff = 2048；正弦位置编码；前馈网络逐位置两层线性变换加 ReLU；Adam（β1 = 0.9、β2 = 0.98、ε = 10-9）配 warmup 4000 的学习率调度；dropout 0.1、label smoothing 0.1",
+    "metrics": "BLEU（翻译质量）、训练 FLOPs 与训练时间（成本）、dev perplexity、成分句法分析 F1",
+    "results": [
+      {
+        "metric": "BLEU (EN-DE)",
+        "value": "28.4",
+        "condition": "WMT 2014，big 模型",
+        "evidence": "p8.b7"
+      },
+      {
+        "metric": "BLEU (EN-FR)",
+        "value": "41.0",
+        "condition": "WMT 2014，big 模型",
+        "evidence": "p8.b8"
+      },
+      {
+        "metric": "BLEU 差 (single-head 对最佳设置)",
+        "value": "0.9",
+        "condition": "Table 3 row (A)",
+        "evidence": "p9.b5"
+      },
+      {
+        "metric": "F1 (WSJ only)",
+        "value": "优于 Berkeley Parser",
+        "condition": "仅 WSJ 40K 句",
+        "evidence": "p10.b5"
+      }
+    ],
+    "premises": [
+      "解释点积方差时假设 q、k 各分量独立、均值 0、方差 1（3.2.1）",
+      "残差连接要求子层与嵌入层输出维度一致，故 dmodel = 512"
+    ],
+    "conclusion": "Transformer 是首个完全基于注意力的序列转换模型，在两个 WMT 2014 翻译任务上刷新单模型最好成绩，并以更少的训练时间达到该结果",
+    "contributions": [
+      "提出仅用注意力（无循环、无卷积）的序列转换架构",
+      "多头注意力与缩放点积注意力",
+      "正弦位置编码",
+      "在机器翻译与成分句法分析上验证架构的通用性"
+    ],
+    "limitations": [
+      "论文未报告多次运行的方差或显著性检验（agent_inference：原文无对应段落）",
+      "正弦编码可外推到更长序列只是作者给出的理由，未提供外推实验（author_interpretation）",
+      "成分句法分析的半监督设置依赖约 17M 句外部语料（reported），与架构本身的贡献需分开看待"
+    ],
+    "reproducibility": "数据规模与训练细节在 5.1–5.4 给出（4.5 million 句对、37000 BPE 词表、25000 tokens/batch、8×P100、100,000 与 300,000 steps、Adam 参数、warmup 4000、dropout 0.1、label smoothing 0.1）；未给出代码链接与随机种子，未见多次运行结果"
+  },
+  "answers": [
+    {
+      "question": "该模型如何降低序列建模中的顺序计算量？",
+      "answer": "以自注意力取代循环层：自注意力用常数级顺序操作连接所有位置，循环层需要 O(n) 顺序操作；多头注意力在降低每个头维度的同时保持总计算量与全维单头注意力相当，因此可以在不增加计算的前提下并行化。",
+      "evidence": [
+        {
+          "block": "p6.b13",
+          "quote": "As noted in Table 1, a self-attention layer connects all positions with a constant number of sequentially executed operations, whereas a recurrent layer requires O(n) sequential operations."
+        },
+        {
+          "block": "p5.b5",
+          "quote": "Due to the reduced dimension of each head, the total computational cost is similar to that of single-head attention with full dimensionality."
+        }
+      ]
+    }
+  ],
+  "uncertainty": [
+    "年份与会议信息来自 arXiv 编号 1706.03762，PDF 正文与首页未标注年份/会议",
+    "Table 2/3/4 的数值以文本流形式抽取，行列对应关系未逐格核对；本笔记只引用正文句子中的数值",
+    "原文中的 'sourcetarget' 是 PDF 断词合并产物（原文为 source-target），引用时保留原样"
+  ]
+}

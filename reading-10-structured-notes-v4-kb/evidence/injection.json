@@ -1,0 +1,151 @@
+{
+ "rows": [
+  {
+   "doc": "P1",
+   "type": "number_change",
+   "hits": 5,
+   "variants": 5
+  },
+  {
+   "doc": "P1",
+   "type": "unit_change",
+   "hits": 5,
+   "variants": 5
+  },
+  {
+   "doc": "P1",
+   "type": "polarity_flip",
+   "hits": 4,
+   "variants": 5
+  },
+  {
+   "doc": "P1",
+   "type": "modality_raise",
+   "hits": 5,
+   "variants": 5
+  },
+  {
+   "doc": "P1",
+   "type": "quote_drift",
+   "hits": 5,
+   "variants": 5
+  },
+  {
+   "doc": "P1",
+   "type": "attribution",
+   "hits": 5,
+   "variants": 5
+  },
+  {
+   "doc": "P1",
+   "type": "evidence_dropped",
+   "hits": 5,
+   "variants": 5
+  },
+  {
+   "doc": "P1",
+   "type": "state_no_reason",
+   "hits": 5,
+   "variants": 5
+  },
+  {
+   "doc": "S2-mech",
+   "type": "number_change",
+   "hits": 5,
+   "variants": 5
+  },
+  {
+   "doc": "S2-mech",
+   "type": "unit_change",
+   "hits": 5,
+   "variants": 5
+  },
+  {
+   "doc": "S2-mech",
+   "type": "polarity_flip",
+   "hits": 2,
+   "variants": 5
+  },
+  {
+   "doc": "S2-mech",
+   "type": "modality_raise",
+   "hits": 5,
+   "variants": 5
+  },
+  {
+   "doc": "S2-mech",
+   "type": "quote_drift",
+   "hits": 5,
+   "variants": 5
+  },
+  {
+   "doc": "S2-mech",
+   "type": "attribution",
+   "hits": 5,
+   "variants": 5
+  },
+  {
+   "doc": "S2-mech",
+   "type": "evidence_dropped",
+   "hits": 5,
+   "variants": 5
+  },
+  {
+   "doc": "S2-mech",
+   "type": "state_no_reason",
+   "hits": 5,
+   "variants": 5
+  },
+  {
+   "doc": "S3-biomed",
+   "type": "number_change",
+   "hits": 5,
+   "variants": 5
+  },
+  {
+   "doc": "S3-biomed",
+   "type": "unit_change",
+   "hits": 5,
+   "variants": 5
+  },
+  {
+   "doc": "S3-biomed",
+   "type": "polarity_flip",
+   "hits": 5,
+   "variants": 5
+  },
+  {
+   "doc": "S3-biomed",
+   "type": "modality_raise",
+   "hits": 5,
+   "variants": 5
+  },
+  {
+   "doc": "S3-biomed",
+   "type": "quote_drift",
+   "hits": 5,
+   "variants": 5
+  },
+  {
+   "doc": "S3-biomed",
+   "type": "attribution",
+   "hits": 5,
+   "variants": 5
+  },
+  {
+   "doc": "S3-biomed",
+   "type": "evidence_dropped",
+   "hits": 5,
+   "variants": 5
+  },
+  {
+   "doc": "S3-biomed",
+   "type": "state_no_reason",
+   "hits": 5,
+   "variants": 5
+  }
+ ],
+ "total_hits": 116,
+ "total_variants": 120,
+ "rate": 0.9667
+}
