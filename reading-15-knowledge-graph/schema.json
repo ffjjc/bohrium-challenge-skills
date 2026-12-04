@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "language": "zh-CN",
+  "source_scope": ["primary", "secondary"],
+  "entity_types": {
+    "paper":           {"label_zh": "科研文献",   "definition": "作为来源的论文/文献本身，用于溯源，通常不是抽取对象"},
+    "researcher":      {"label_zh": "研究者/机构", "definition": "作者自述或引用的研究者、课题组、机构"},
+    "research_question": {"label_zh": "研究问题/任务", "definition": "论文要解决的目标、问题或研究任务"},
+    "method":          {"label_zh": "研究方法",   "definition": "被使用或被提出的算法、流程、实验步骤、表征手段"},
+    "model":           {"label_zh": "算法及模型", "definition": "具体的算法实例、计算模型、训练模型（含版本）"},
+    "material":        {"label_zh": "材料及研究对象", "definition": "被研究或实验使用的物质、样品、体系（含晶型/纯度/版本）"},
+    "equipment":       {"label_zh": "实验设备",   "definition": "仪器、装置、光源、反应器等实验设备"},
+    "dataset":         {"label_zh": "数据集",     "definition": "被使用或被构建的数据集、语料、评测集"},
+    "condition":       {"label_zh": "实验条件",   "definition": "温度、压力、浓度、光照、剂量等实验条件变量"},
+    "metric":          {"label_zh": "评价指标",   "definition": "被测量、评价或报告的度量（如准确率、产氢速率）"},
+    "result":          {"label_zh": "实验结果",   "definition": "论文陈述的定量结果、数值结论或发现"},
+    "concept":         {"label_zh": "科学概念",   "definition": "其他有明确定义的科学概念、机制、现象"},
+    "other":           {"label_zh": "其他科学术语", "definition": "不属于以上类型的科学专有术语"}
+  },
+  "relation_types": {
+    "uses":        {"label_zh": "使用",  "definition": "主体使用客体（方法/材料/设备/数据集用于某任务）"},
+    "part_of":     {"label_zh": "组成",  "definition": "主体是客体的一部分/组成成分"},
+    "is_a":        {"label_zh": "属于",  "definition": "主体是客体的一种/下位概念"},
+    "proposes":    {"label_zh": "提出",  "definition": "研究者/文献提出方法、模型或研究问题"},
+    "compares":    {"label_zh": "比较",  "definition": "主体与客体进行比较（须有比较对象与基准）"},
+    "outperforms": {"label_zh": "改善/优于", "definition": "主体在指定指标上优于客体（须有数值+条件证据）"},
+    "reduces":     {"label_zh": "降低",  "definition": "主体降低客体的某指标/效应"},
+    "affects":     {"label_zh": "影响",  "definition": "主体对客体产生（正向/负向）影响"},
+    "validates":   {"label_zh": "验证",  "definition": "主体验证/证实客体的结论或假设"},
+    "depends_on":  {"label_zh": "依赖",  "definition": "主体依赖于客体（前提/输入/条件依赖）"},
+    "supports":    {"label_zh": "支持",  "definition": "证据/结果支持某结论或主张"},
+    "contradicts": {"label_zh": "矛盾",  "definition": "主体与客体的结论/数值/条件相互矛盾"},
+    "evaluates":   {"label_zh": "评测",  "definition": "指标或方法用于评测某任务/模型"},
+    "reports":     {"label_zh": "报告",  "definition": "文献/研究者报告某结果或指标"},
+    "correlates":  {"label_zh": "统计关联", "definition": "主体与客体存在统计相关（非因果）"}
+  },
+  "qualifier_slots": {
+    "condition":         "list of {variable, value, unit} 实验条件",
+    "metric":            "string 评价指标名",
+    "value":             "number|string 定量结果",
+    "unit":              "string 单位（可空串，不可缺失）",
+    "comparison_target": "string 比较对象/基准",
+    "negation":          "boolean 是否否定",
+    "modality":          "reported|hedged|hypothesized|inferred|transferred 情态",
+    "statistical_type":  "causal|comparative|predictive|statistical|correlational|proportional|mechanistic|null 统计/语义类型",
+    "significance":      "string 统计显著性（如 p<0.05 / n.s. / null）",
+    "evidence_strength": "direct|implied|transferred 证据强度"
+  },
+  "attribution": ["author_asserted", "cited_transfer"],
+  "alignment_decision": ["merged", "distinct", "conflict", "undecided"],
+  "conflict_kind": [
+    "type_conflict", "duplicate_node", "duplicate_relation", "wrong_merge",
+    "direction_error", "numeric_inconsistency", "unit_inconsistency",
+    "causal_correlation_confusion", "missing_condition", "unsupported_relation",
+    "source_contradiction", "same_name_different_entity"
+  ],
+  "result_status": ["success", "partial", "unable", "rejected"]
+}
