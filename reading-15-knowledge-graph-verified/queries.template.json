@@ -1,0 +1,41 @@
+{
+  "queries": [
+    {
+      "id": "q1",
+      "natural_language": "两篇论文各自使用了哪些材料/研究对象？",
+      "type": "by_type",
+      "entity_type": "material",
+      "evidence": []
+    },
+    {
+      "id": "q2",
+      "natural_language": "某方法是否被用于某任务？（有证据的 supported_relation）",
+      "type": "supported_relation",
+      "subject": "n<方法id>",
+      "object": "n<任务id>",
+      "evidence": []
+    },
+    {
+      "id": "q3",
+      "natural_language": "同一概念（如 TiO2）在两篇论文中分别报告了什么陈述？",
+      "type": "cross_paper",
+      "node": "n<概念id>",
+      "evidence": []
+    },
+    {
+      "id": "q4",
+      "natural_language": "两篇论文之间存在哪些数值或结论冲突？",
+      "type": "conflicts",
+      "evidence": []
+    },
+    {
+      "id": "q5",
+      "natural_language": "某方法经由什么路径连接到某指标？（多跳路径，仅报告不推断因果）",
+      "type": "path",
+      "from": "n<起点id>",
+      "to": "n<终点id>",
+      "evidence": []
+    }
+  ],
+  "_note": "正式执行时按第 5 节查询设计，替换占位 id 并给每个查询补 evidence（回引原文 quote）；至少 3 个，覆盖跨篇对齐、证据回查与冲突。"
+}
