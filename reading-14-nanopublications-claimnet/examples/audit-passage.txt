@@ -1,0 +1,7 @@
+Synthetic audit passage (not a real paper). Used only to exercise the claim-network audit.
+The regenerated LiFePO4 cathode retained 83.2% of its initial capacity after 500 cycles at 1C at 25 °C.
+The same regenerated LiFePO4 cathode retained 71.4% of its initial capacity after 500 cycles at 1C at 25 °C, as listed in Table 2.
+The pristine LiFePO4 cathode retained 61.4% of its initial capacity after 500 cycles at 1C at 25 °C.
+The regenerated LiFePO4 cathode delivered a discharge capacity of 158.7 mAh g-1 at 0.1C at 25 °C.
+All cells in the study retained at least 50% of their initial capacity.
+Direct regeneration therefore causes the observed capacity recovery in the regenerated cathode.

@@ -1,0 +1,4 @@
+{
+  "case_id": "audit-example",
+  "materials": [{"id": "S1", "path": "audit-passage.txt"}]
+}

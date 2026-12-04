@@ -1,0 +1,85 @@
+{
+  "schema": "nanoev-ledger/1",
+  "case_id": "audit-example",
+  "note": "Synthetic example for the claim-network audit. Not a real paper and not an evaluation answer.",
+  "claims": [
+    {
+      "cid": "C01",
+      "statement": "The regenerated LiFePO4 cathode retained 83.2% of its initial capacity.",
+      "subject": {"label": "The regenerated LiFePO4 cathode"},
+      "predicate": "has_value",
+      "object": {"label": "initial capacity", "value": 83.2, "unit": "%"},
+      "qualifiers": {"cycles": "after 500 cycles", "current_rate": "at 1C", "temperature": "at 25 \u00b0C"},
+      "polarity": "positive",
+      "modality": "asserted",
+      "assessment": "direct",
+      "claim_type": "experimental_result",
+      "evidence": [{"source": "S1", "quote": "The regenerated LiFePO4 cathode retained 83.2% of its initial capacity after 500 cycles at 1C at 25 \u00b0C.", "locator": {"page": 1, "section": "results", "block": "p1-b3"}, "role": "measurement"}]
+    },
+    {
+      "cid": "C02",
+      "statement": "The same regenerated LiFePO4 cathode retained 71.4% of its initial capacity.",
+      "subject": {"label": "The same regenerated LiFePO4 cathode"},
+      "predicate": "has_value",
+      "object": {"label": "initial capacity", "value": 71.4, "unit": "%"},
+      "qualifiers": {"cycles": "after 500 cycles", "current_rate": "at 1C", "temperature": "at 25 \u00b0C", "site": "Table 2"},
+      "polarity": "positive",
+      "modality": "asserted",
+      "assessment": "conflict",
+      "claim_type": "experimental_result",
+      "evidence": [{"source": "S1", "quote": "The same regenerated LiFePO4 cathode retained 71.4% of its initial capacity after 500 cycles at 1C at 25 \u00b0C, as listed in Table 2.", "locator": {"page": 1, "section": "results", "block": "p1-b4"}, "role": "measurement"}]
+    },
+    {
+      "cid": "C03",
+      "statement": "The pristine LiFePO4 cathode retained 61.4% of its initial capacity.",
+      "subject": {"label": "The pristine LiFePO4 cathode"},
+      "predicate": "has_value",
+      "object": {"label": "initial capacity", "value": 61.4, "unit": "%"},
+      "qualifiers": {"cycles": "after 500 cycles", "current_rate": "at 1C", "temperature": "at 25 \u00b0C"},
+      "polarity": "positive",
+      "modality": "asserted",
+      "assessment": "direct",
+      "claim_type": "experimental_result",
+      "evidence": [{"source": "S1", "quote": "The pristine LiFePO4 cathode retained 61.4% of its initial capacity after 500 cycles at 1C at 25 \u00b0C.", "locator": {"page": 1, "section": "results", "block": "p1-b5"}, "role": "measurement"}]
+    },
+    {
+      "cid": "C04",
+      "statement": "The regenerated LiFePO4 cathode delivered a discharge capacity of 158.7 mAh g-1.",
+      "subject": {"label": "The regenerated LiFePO4 cathode"},
+      "predicate": "has_value",
+      "object": {"label": "discharge capacity", "value": 158.7, "unit": "mAh g-1"},
+      "qualifiers": {"current_rate": "at 0.1C", "temperature": "at 25 \u00b0C"},
+      "polarity": "positive",
+      "modality": "asserted",
+      "assessment": "direct",
+      "claim_type": "experimental_result",
+      "evidence": [{"source": "S1", "quote": "The regenerated LiFePO4 cathode delivered a discharge capacity of 158.7 mAh g-1 at 0.1C at 25 \u00b0C.", "locator": {"page": 1, "section": "results", "block": "p1-b6"}, "role": "measurement"}]
+    },
+    {
+      "cid": "C05",
+      "statement": "All cells in the study retained at least 50% of their initial capacity.",
+      "subject": {"label": "All cells in the study"},
+      "predicate": "has_value",
+      "object": {"label": "initial capacity", "value": 50, "unit": "%"},
+      "qualifiers": {},
+      "polarity": "positive",
+      "modality": "asserted",
+      "assessment": "inferred",
+      "claim_type": "observation",
+      "evidence": [{"source": "S1", "quote": "All cells in the study retained at least 50% of their initial capacity.", "locator": {"page": 1, "section": "discussion", "block": "p1-b7"}, "role": "measurement"}]
+    },
+    {
+      "cid": "C06",
+      "statement": "Direct regeneration causes the observed capacity recovery in the regenerated cathode.",
+      "subject": {"label": "Direct regeneration"},
+      "predicate": "causes",
+      "object": {"label": "capacity recovery", "value": null, "unit": null},
+      "qualifiers": {},
+      "polarity": "positive",
+      "modality": "asserted",
+      "assessment": "inferred",
+      "claim_type": "mechanism",
+      "evidence": [{"source": "S1", "quote": "Direct regeneration therefore causes the observed capacity recovery in the regenerated cathode.", "locator": {"page": 1, "section": "discussion", "block": "p1-b8"}, "role": "measurement"}]
+    }
+  ]
+}

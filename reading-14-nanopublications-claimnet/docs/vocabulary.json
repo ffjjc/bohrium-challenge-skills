@@ -1,0 +1,78 @@
+{
+  "name": "NanoEvidence-Pro controlled predicate vocabulary",
+  "namespace": "https://w3id.org/nanoevidence/ns#",
+  "version": "1.0",
+  "note": "Predicates are http(s) IRIs, as the nanopublication guidelines require. A natural-language relation that is not listed here must be mapped to the closest entry and explained in the claim's qualifiers; the pipeline flags unmapped predicates as weak_predicate instead of inventing a term.",
+  "predicates": {
+    "increases": {
+      "uri": "increases",
+      "family": "increase",
+      "label": "increases / raises / improves",
+      "definition": "The subject raises the value, rate or quality of the object under the stated conditions.",
+      "examples": ["increases capacity retention", "raises ionic conductivity", "improves cycling stability"]
+    },
+    "decreases": {
+      "uri": "decreases",
+      "family": "decrease",
+      "label": "decreases / reduces / inhibits",
+      "definition": "The subject lowers the value, rate or quality of the object under the stated conditions.",
+      "examples": ["decreases capacity fade", "reduces overpotential", "inhibits dendrite growth"]
+    },
+    "associated_with": {
+      "uri": "associatedWith",
+      "family": "associate",
+      "label": "associated with / correlated with",
+      "definition": "A reported association without a demonstrated causal direction. Never use for causal claims.",
+      "examples": ["is associated with higher impedance"]
+    },
+    "causes": {
+      "uri": "causes",
+      "family": "cause",
+      "label": "causes / leads to / results in",
+      "definition": "The source states or demonstrates that the subject brings about the object. Requires an intervention, mechanism or explicit causal wording in the evidence.",
+      "examples": ["causes structural degradation", "leads to capacity loss"]
+    },
+    "enables": {
+      "uri": "enables",
+      "family": "cause",
+      "label": "enables / allows / permits",
+      "definition": "The subject makes the object possible without claiming it is the sole cause.",
+      "examples": ["enables room-temperature operation"]
+    },
+    "maintains": {
+      "uri": "maintains",
+      "family": "stable",
+      "label": "maintains / retains / remains",
+      "definition": "The subject keeps the object at a stated level over a stated interval.",
+      "examples": ["retains 83% capacity after 500 cycles"]
+    },
+    "has_value": {
+      "uri": "hasValue",
+      "family": "stable",
+      "label": "has value",
+      "definition": "The subject has the stated measured value; use when the claim reports a number rather than a direction.",
+      "examples": ["has an initial capacity of 160 mAh g-1"]
+    },
+    "measures": {
+      "uri": "measures",
+      "family": "associate",
+      "label": "measures / quantifies",
+      "definition": "A method or instrument reports a quantity of the object.",
+      "examples": ["XRD measures the lattice parameter"]
+    },
+    "compares_with": {
+      "uri": "comparedWith",
+      "family": "associate",
+      "label": "compared with",
+      "definition": "An explicit comparison; the comparator must appear in qualifiers.comparator.",
+      "examples": ["outperforms the pristine cathode"]
+    },
+    "reports": {
+      "uri": "reports",
+      "family": "associate",
+      "label": "reports",
+      "definition": "The source reports an observation without asserting a mechanism (use for observations and negative results).",
+      "examples": ["reports no visible cracks after cycling"]
+    }
+  }
+}
