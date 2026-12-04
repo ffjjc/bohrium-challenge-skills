@@ -1,0 +1,179 @@
+{
+  "version": "1.1.0",
+  "packaging": "clean-2026-12-03: MANIFEST.sha256 merged into this file, UTF-8 BOM removed from SKILL.md",
+  "files": [
+    {
+      "path": "GITHUB_URL.txt",
+      "bytes": 100,
+      "sha256": "b2a747c9f90d21d434219aa6b53f3fc063fe27dd7974abb8192da97e98d846a2"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4127,
+      "sha256": "01ec97f3d26768125b3ad23a7aa342cb0e34302eb66faf853f009852fa74ae1a"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 11661,
+      "sha256": "0750f4e7d5e432da6a27d1b0479f2cfb91a1dced7488f6cab659347f6f1445bc"
+    },
+    {
+      "path": "docs/LIMITS.md",
+      "bytes": 4606,
+      "sha256": "70a3d6236591ed1bed34c45a94e680cf5aa6eb0b22373bdc3302b456bdcb943c"
+    },
+    {
+      "path": "examples/build_example_output.py",
+      "bytes": 3232,
+      "sha256": "c1bad5b2365aab91cfcef4a9ffc921e45e0906417af86aac89a89d10f765d482"
+    },
+    {
+      "path": "examples/example_output.json",
+      "bytes": 8474,
+      "sha256": "962f4aa51f36fbe0d305edd08c2d003de52405e096b18df395dadbc02d95903f"
+    },
+    {
+      "path": "examples/make_example_pdf.py",
+      "bytes": 6087,
+      "sha256": "c50f9b44b4626ba107e14274cefea520c1a905fd1d2275dac07de6ff31c99fa7"
+    },
+    {
+      "path": "references/BENCHMARK.md",
+      "bytes": 4833,
+      "sha256": "62cf01e2dc3dfdd629e00c5e0db9e951bd799f3967710f37a0fa5937cca46171"
+    },
+    {
+      "path": "references/CLOSURE.md",
+      "bytes": 5670,
+      "sha256": "6efb5193d8db97059ec752c18b7f23a619788d64fe47f602c0748f349803dc05"
+    },
+    {
+      "path": "references/METHOD.md",
+      "bytes": 5620,
+      "sha256": "c303ebf38e865637865fa8d9cc39a55305d1f8f4b3d3dbd28b577142a4a9ebc2"
+    },
+    {
+      "path": "sci_parse.py",
+      "bytes": 445,
+      "sha256": "d7ef2e32cf06d36dc383af6c6e78cd9a54930e544ef778d90f41d8f46ab35e1f"
+    },
+    {
+      "path": "sciparse/__init__.py",
+      "bytes": 427,
+      "sha256": "c854649b32448fc5292031585a48f14d85e8ad08fc5689a264936d5e12f89b2d"
+    },
+    {
+      "path": "sciparse/cli.py",
+      "bytes": 3355,
+      "sha256": "170e2cf83405bcd550203fc23d816d314b5d8eb80499d7570443a3deedc94013"
+    },
+    {
+      "path": "sciparse/closure.py",
+      "bytes": 15322,
+      "sha256": "e3bfe0df2c4f5d86bd3e86d590f081dafa376436713a8821126e06ae4dcca8df"
+    },
+    {
+      "path": "sciparse/consistency.py",
+      "bytes": 13932,
+      "sha256": "08575513fdd777470f9c4b372570e5f2e0a6150565d1fb7798bc46a3731c0a3a"
+    },
+    {
+      "path": "sciparse/contract.py",
+      "bytes": 7422,
+      "sha256": "57d0fa4c7c9c41040f4247ed51ca43e9cbfd32d00a94accda2124ff8bfa07bcb"
+    },
+    {
+      "path": "sciparse/emit.py",
+      "bytes": 8741,
+      "sha256": "5711fa46c2a2dcd51889270f6912a5e625e96738c489f85a5c37ef2b5675f151"
+    },
+    {
+      "path": "sciparse/evidence.py",
+      "bytes": 4625,
+      "sha256": "d01bb6c3c1d5e8d31bc109119a45e792115a68940ead6820de2575d516092cd4"
+    },
+    {
+      "path": "sciparse/formulas.py",
+      "bytes": 7897,
+      "sha256": "5e9ae4234bfa1637a8fcfa9c0ddf8aa49e2e6d997198f15ff41ea3961d357da9"
+    },
+    {
+      "path": "sciparse/layout.py",
+      "bytes": 19980,
+      "sha256": "1d45e84584659b14817db86f91c9e01aa73890f401510d822f5cae15fe4e5b74"
+    },
+    {
+      "path": "sciparse/ocr.py",
+      "bytes": 4409,
+      "sha256": "970dc45234a4811780593514c95fe62565bea43bb1df9ced17f9b8676aa150f3"
+    },
+    {
+      "path": "sciparse/pdfio.py",
+      "bytes": 13320,
+      "sha256": "b32bf8778270e267c39aa7b4f4f306f98a448ea917db93f54cc67634fca49ea0"
+    },
+    {
+      "path": "sciparse/pipeline.py",
+      "bytes": 25675,
+      "sha256": "55a549498e16b2a69b4a7b45e0f2d25c07a3a45a99917db87029c21a3e43bd6f"
+    },
+    {
+      "path": "sciparse/refs.py",
+      "bytes": 2105,
+      "sha256": "1c9bc7eabbc98d06f52eebd511e5562d1137f8a5529c21bfefb3fc98dc5b3800"
+    },
+    {
+      "path": "sciparse/roles.py",
+      "bytes": 17902,
+      "sha256": "99e5617fae57281054a69ed9c0a9b1c4f19b18b0124b36147bbee657c8f2f24b"
+    },
+    {
+      "path": "sciparse/tables.py",
+      "bytes": 24737,
+      "sha256": "4190382bd7ddc0d80655bccb4bd8aa0490cd1f42b5978f013f099342cd0f3e3f"
+    },
+    {
+      "path": "tests/test_closure.py",
+      "bytes": 6735,
+      "sha256": "1bfc13d48aacebd9e7a14ca8d49112917928702a8fd41a616561b56215d70179"
+    },
+    {
+      "path": "tests/test_consistency.py",
+      "bytes": 4492,
+      "sha256": "c6e7bd479b65b8cc69ed37268579c18616b67e17af3ff8840243872cefd6b028"
+    },
+    {
+      "path": "tests/test_contract_evidence.py",
+      "bytes": 5165,
+      "sha256": "37bea2a98c0ada6edd7cce00878003fcaf88ee48a18457d742d7b362868d049b"
+    },
+    {
+      "path": "tests/test_formulas.py",
+      "bytes": 4333,
+      "sha256": "05ea949482b70437871b140f93ed318fa7afb89797f7f69e795d87d984713580"
+    },
+    {
+      "path": "tests/test_integration.py",
+      "bytes": 5914,
+      "sha256": "a3a4d8b4e9a486136924802db8484640908f835c67ea7ae61c8abb2eaf8868a0"
+    },
+    {
+      "path": "tests/test_layout.py",
+      "bytes": 5880,
+      "sha256": "c5b3684659be324b6b444c74bb16a1c476a953dd44f462ea7cfc2f5abfbb3934"
+    },
+    {
+      "path": "tests/test_tables.py",
+      "bytes": 5100,
+      "sha256": "b517d74d61728308dd62b91b02647c1669e2a4468f0ffc7673f7c4773c2641ac"
+    },
+    {
+      "path": "tools/score.py",
+      "bytes": 8269,
+      "sha256": "19a8fc85aa7802f0d9055ea9576d327ea3bf61d4ca6cbc176a64474e12d1e35a"
+    }
+  ],
+  "file_count": 34,
+  "total_bytes": 270592,
+  "largest_bytes": 25675
+}
