@@ -1,0 +1,547 @@
+{
+  "schema": "nanoev-sample/1",
+  "notice": "示例数据，不是正式案例结果。段子由本项目自行撰写，用于演示字段填法与二十条断言的拆法；不得用作任何评测答案。",
+  "how_to_use": "把 passages 中任一段写成 passage.txt，按 docs/fields.md 组装 case.json，运行 run.py prepare，再按本文件的 claims 写 ledger.json，最后 compile/verify/result。",
+  "counts": {
+    "passages": 10,
+    "claims": 20
+  },
+  "passages": [
+    {
+      "id": "syn01_multi_conclusion",
+      "phenomena": [
+        "同一段落多个结论"
+      ],
+      "text": "The coated sample retained 91.2% of its initial capacity after 300 cycles at 2C. Its rate capability also improved, delivering 128 mAh g-1 at 5C, whereas the bare sample delivered 96 mAh g-1 under the same conditions. In contrast, the coated sample showed no improvement in low-temperature performance at -20 °C."
+    },
+    {
+      "id": "syn02_multi_condition",
+      "phenomena": [
+        "一个结论包含多个实验条件"
+      ],
+      "text": "After annealing at 700 °C for 2 h under an argon atmosphere, the pellet reached an ionic conductivity of 1.1 mS cm-1 at room temperature, measured by impedance spectroscopy between 1 MHz and 0.1 Hz."
+    },
+    {
+      "id": "syn03_numbers_units_comparator",
+      "phenomena": [
+        "数值、单位、样本及比较对象复杂"
+      ],
+      "text": "In the intention-to-treat population (n = 214), the treatment group showed a mean reduction of 4.8 mmHg (95% CI 2.1 to 7.5, p = 0.001) in systolic blood pressure compared with placebo (n = 208), whereas diastolic pressure did not differ between groups (p = 0.42)."
+    },
+    {
+      "id": "syn04_uncertain",
+      "phenomena": [
+        "不确定性与情态"
+      ],
+      "text": "These observations suggest that grain-boundary diffusion may dominate at 600 °C, although the present data cannot exclude a contribution from dislocation climb. A contribution from surface diffusion is unlikely given the measured activation energy."
+    },
+    {
+      "id": "syn05_multi_location",
+      "phenomena": [
+        "需要多个原文位置联合支持"
+      ],
+      "text": "Samples were cycled between 2.5 V and 4.2 V at 1C in a coin cell with lithium metal counter electrodes. The cells were held at 25 °C in a climate chamber.\n\nTable 1. Capacity retention after 500 cycles. Sample A: 88.4%; Sample B: 71.2%.\n\nThe coated sample (Sample A) retained substantially more capacity than the uncoated control (Sample B) after 500 cycles."
+    },
+    {
+      "id": "syn06_text_table_caption",
+      "phenomena": [
+        "正文、表格、图注共同提供证据"
+      ],
+      "text": "Fig. 2. Cycling performance of the composite at 60 °C and 1C over 200 cycles. Error bars denote standard deviation over three cells.\n\nTable 2. Initial discharge capacity of the composite at 0.1C and 25 °C: 165.3 mAh g-1 (mean of three cells, s.d. 2.1).\n\nAt 0.1C the composite delivered 165.3 mAh g-1, consistent with the value listed in Table 2."
+    },
+    {
+      "id": "syn07_repeat",
+      "phenomena": [
+        "同一结果在摘要、结果、结论重复出现"
+      ],
+      "text": "Abstract: The optimized electrolyte enables 92% capacity retention after 1000 cycles at 1C.\n\nResults: The optimized electrolyte retained 92% of its initial capacity after 1000 cycles at 1C, while the baseline electrolyte retained 64%.\n\nConclusion: We show that 92% retention over 1000 cycles at 1C is achievable with the optimized formulation."
+    },
+    {
+      "id": "syn08_surface_conflict",
+      "phenomena": [
+        "不同条件下看似矛盾的结果"
+      ],
+      "text": "At 25 °C the additive increased the ionic conductivity from 0.8 to 1.6 mS cm-1. At 60 °C, however, the additive slightly decreased the conductivity from 4.2 to 3.9 mS cm-1, which we attribute to aggregation of the additive at elevated temperature."
+    },
+    {
+      "id": "syn09_attribution",
+      "phenomena": [
+        "论文引用他人结论"
+      ],
+      "text": "Zhang et al. reported that a 5 nm carbon coating raised the rate capability of LiFePO4 by 30% [14]. In our experiments, a 3 nm coating raised the rate capability by only 8%, and thicker coatings reduced it."
+    },
+    {
+      "id": "syn10_missing_metadata",
+      "phenomena": [
+        "原文缺少部分来源信息"
+      ],
+      "text": "The sample exhibited a hardness of 412 HV after aging for 24 h at 180 °C. No information on the measurement standard or the number of indents is given in this section."
+    }
+  ],
+  "claims": [
+    {
+      "id": "S01a",
+      "passage": "syn01_multi_conclusion",
+      "phenomenon": "同一段落多个结论",
+      "statement": "The coated sample retained 91.2% of its initial capacity after 300 cycles at 2C.",
+      "subject": "coated sample",
+      "predicate": "maintains",
+      "object": "capacity retention",
+      "value": 91.2,
+      "unit": "%",
+      "qualifiers": {
+        "cycles": "300 cycles",
+        "current_rate": "2C"
+      },
+      "polarity": "positive",
+      "modality": "asserted",
+      "evidence": [
+        {
+          "quote": "The coated sample retained 91.2% of its initial capacity after 300 cycles at 2C.",
+          "passage_id": "syn01_multi_conclusion"
+        }
+      ]
+    },
+    {
+      "id": "S01b",
+      "passage": "syn01_multi_conclusion",
+      "phenomenon": "同一段落多个结论",
+      "statement": "The coated sample delivered 128 mAh g-1 at 5C.",
+      "subject": "coated sample",
+      "predicate": "has_value",
+      "object": "rate capacity",
+      "value": 128,
+      "unit": "mAh g-1",
+      "qualifiers": {
+        "current_rate": "5C"
+      },
+      "polarity": "positive",
+      "modality": "asserted",
+      "evidence": [
+        {
+          "quote": "delivering 128 mAh g-1 at 5C",
+          "passage_id": "syn01_multi_conclusion"
+        }
+      ]
+    },
+    {
+      "id": "S01c",
+      "passage": "syn01_multi_conclusion",
+      "phenomenon": "同一段落多个结论",
+      "statement": "The bare sample delivered 96 mAh g-1 at 5C.",
+      "subject": "bare sample",
+      "predicate": "has_value",
+      "object": "rate capacity",
+      "value": 96,
+      "unit": "mAh g-1",
+      "qualifiers": {
+        "current_rate": "5C",
+        "comparator": "coated sample"
+      },
+      "polarity": "positive",
+      "modality": "asserted",
+      "evidence": [
+        {
+          "quote": "whereas the bare sample delivered 96 mAh g-1 under the same conditions",
+          "passage_id": "syn01_multi_conclusion"
+        }
+      ]
+    },
+    {
+      "id": "S01d",
+      "passage": "syn01_multi_conclusion",
+      "phenomenon": "同一段落多个结论",
+      "statement": "The coating produced no improvement in low-temperature performance at -20 °C.",
+      "subject": "coated sample",
+      "predicate": "reports",
+      "object": "low-temperature performance at -20 °C",
+      "value": null,
+      "unit": null,
+      "qualifiers": {
+        "temperature": "-20 °C"
+      },
+      "polarity": "negative",
+      "modality": "asserted",
+      "evidence": [
+        {
+          "quote": "the coated sample showed no improvement in low-temperature performance at -20 °C",
+          "passage_id": "syn01_multi_conclusion"
+        }
+      ]
+    },
+    {
+      "id": "S02a",
+      "passage": "syn02_multi_condition",
+      "phenomenon": "一个结论包含多个实验条件",
+      "statement": "After annealing at 700 °C for 2 h under argon, the pellet reached an ionic conductivity of 1.1 mS cm-1 at room temperature.",
+      "subject": "annealed pellet",
+      "predicate": "has_value",
+      "object": "ionic conductivity",
+      "value": 1.1,
+      "unit": "mS cm-1",
+      "qualifiers": {
+        "temperature": "700 °C",
+        "time": "2 h",
+        "atmosphere": "argon",
+        "measurement_temperature": "room temperature",
+        "method": "impedance spectroscopy"
+      },
+      "polarity": "positive",
+      "modality": "asserted",
+      "evidence": [
+        {
+          "quote": "After annealing at 700 °C for 2 h under an argon atmosphere, the pellet reached an ionic conductivity of 1.1 mS cm-1 at room temperature",
+          "passage_id": "syn02_multi_condition"
+        }
+      ]
+    },
+    {
+      "id": "S03a",
+      "passage": "syn03_numbers_units_comparator",
+      "phenomenon": "数值、单位、样本及比较对象复杂",
+      "statement": "In the intention-to-treat population, the treatment group showed a mean systolic blood pressure reduction of 4.8 mmHg compared with placebo.",
+      "subject": "treatment group",
+      "predicate": "decreases",
+      "object": "systolic blood pressure",
+      "value": 4.8,
+      "unit": "mmHg",
+      "qualifiers": {
+        "population": "intention-to-treat (n = 214)",
+        "comparator": "placebo (n = 208)",
+        "statistics": "95% CI 2.1 to 7.5, p = 0.001"
+      },
+      "polarity": "positive",
+      "modality": "asserted",
+      "evidence": [
+        {
+          "quote": "the treatment group showed a mean reduction of 4.8 mmHg (95% CI 2.1 to 7.5, p = 0.001) in systolic blood pressure compared with placebo (n = 208)",
+          "passage_id": "syn03_numbers_units_comparator"
+        }
+      ]
+    },
+    {
+      "id": "S03b",
+      "passage": "syn03_numbers_units_comparator",
+      "phenomenon": "数值、单位、样本及比较对象复杂",
+      "statement": "Diastolic blood pressure did not differ between the treatment and placebo groups.",
+      "subject": "diastolic pressure",
+      "predicate": "reports",
+      "object": "difference between groups",
+      "value": null,
+      "unit": null,
+      "qualifiers": {
+        "statistics": "p = 0.42"
+      },
+      "polarity": "negative",
+      "modality": "asserted",
+      "evidence": [
+        {
+          "quote": "diastolic pressure did not differ between groups (p = 0.42)",
+          "passage_id": "syn03_numbers_units_comparator"
+        }
+      ]
+    },
+    {
+      "id": "S04a",
+      "passage": "syn04_uncertain",
+      "phenomenon": "不确定性与情态",
+      "statement": "The observations suggest that grain-boundary diffusion may dominate at 600 °C.",
+      "subject": "grain-boundary diffusion",
+      "predicate": "causes",
+      "object": "mass transport at 600 °C",
+      "value": null,
+      "unit": null,
+      "qualifiers": {
+        "temperature": "600 °C"
+      },
+      "polarity": "positive",
+      "modality": "hypothesis",
+      "evidence": [
+        {
+          "quote": "These observations suggest that grain-boundary diffusion may dominate at 600 °C",
+          "passage_id": "syn04_uncertain"
+        }
+      ]
+    },
+    {
+      "id": "S04b",
+      "passage": "syn04_uncertain",
+      "phenomenon": "不确定性与情态",
+      "statement": "The data cannot exclude a contribution from dislocation climb.",
+      "subject": "dislocation climb",
+      "predicate": "reports",
+      "object": "possible contribution",
+      "value": null,
+      "unit": null,
+      "qualifiers": {},
+      "polarity": "uncertain",
+      "modality": "possibility",
+      "evidence": [
+        {
+          "quote": "the present data cannot exclude a contribution from dislocation climb",
+          "passage_id": "syn04_uncertain"
+        }
+      ]
+    },
+    {
+      "id": "S04c",
+      "passage": "syn04_uncertain",
+      "phenomenon": "不确定性与情态",
+      "statement": "A contribution from surface diffusion is unlikely given the measured activation energy.",
+      "subject": "surface diffusion",
+      "predicate": "reports",
+      "object": "contribution",
+      "value": null,
+      "unit": null,
+      "qualifiers": {
+        "basis": "measured activation energy"
+      },
+      "polarity": "negative",
+      "modality": "hypothesis",
+      "evidence": [
+        {
+          "quote": "A contribution from surface diffusion is unlikely given the measured activation energy.",
+          "passage_id": "syn04_uncertain"
+        }
+      ]
+    },
+    {
+      "id": "S05a",
+      "passage": "syn05_multi_location",
+      "phenomenon": "需要多个原文位置联合支持",
+      "statement": "Sample A retained 88.4% of capacity after 500 cycles at 1C between 2.5 V and 4.2 V.",
+      "subject": "Sample A (coated)",
+      "predicate": "maintains",
+      "object": "capacity retention",
+      "value": 88.4,
+      "unit": "%",
+      "qualifiers": {
+        "cycles": "500 cycles",
+        "current_rate": "1C",
+        "voltage": "2.5-4.2 V",
+        "temperature": "25 °C"
+      },
+      "polarity": "positive",
+      "modality": "asserted",
+      "evidence": [
+        {
+          "quote": "Table 1. Capacity retention after 500 cycles. Sample A: 88.4%",
+          "passage_id": "syn05_multi_location"
+        },
+        {
+          "quote": "Samples were cycled between 2.5 V and 4.2 V at 1C",
+          "passage_id": "syn05_multi_location"
+        }
+      ]
+    },
+    {
+      "id": "S06a",
+      "passage": "syn06_text_table_caption",
+      "phenomenon": "正文、表格、图注共同提供证据",
+      "statement": "The composite delivered an initial discharge capacity of 165.3 mAh g-1 at 0.1C and 25 °C.",
+      "subject": "composite",
+      "predicate": "has_value",
+      "object": "initial discharge capacity",
+      "value": 165.3,
+      "unit": "mAh g-1",
+      "qualifiers": {
+        "current_rate": "0.1C",
+        "temperature": "25 °C",
+        "statistics": "mean of three cells, s.d. 2.1"
+      },
+      "polarity": "positive",
+      "modality": "asserted",
+      "evidence": [
+        {
+          "quote": "Table 2. Initial discharge capacity of the composite at 0.1C and 25 °C: 165.3 mAh g-1",
+          "passage_id": "syn06_text_table_caption"
+        },
+        {
+          "quote": "At 0.1C the composite delivered 165.3 mAh g-1",
+          "passage_id": "syn06_text_table_caption"
+        }
+      ]
+    },
+    {
+      "id": "S06b",
+      "passage": "syn06_text_table_caption",
+      "phenomenon": "正文、表格、图注共同提供证据",
+      "statement": "The cycling performance of the composite was measured at 60 °C and 1C over 200 cycles.",
+      "subject": "composite",
+      "predicate": "reports",
+      "object": "cycling performance measurement",
+      "value": 200,
+      "unit": "cycles",
+      "qualifiers": {
+        "temperature": "60 °C",
+        "current_rate": "1C"
+      },
+      "polarity": "positive",
+      "modality": "asserted",
+      "evidence": [
+        {
+          "quote": "Cycling performance of the composite at 60 °C and 1C over 200 cycles",
+          "passage_id": "syn06_text_table_caption"
+        }
+      ]
+    },
+    {
+      "id": "S07a",
+      "passage": "syn07_repeat",
+      "phenomenon": "同一结果在摘要、结果、结论重复出现",
+      "statement": "The optimized electrolyte retained 92% of its initial capacity after 1000 cycles at 1C.",
+      "subject": "optimized electrolyte",
+      "predicate": "maintains",
+      "object": "capacity retention",
+      "value": 92,
+      "unit": "%",
+      "qualifiers": {
+        "cycles": "1000 cycles",
+        "current_rate": "1C"
+      },
+      "polarity": "positive",
+      "modality": "asserted",
+      "evidence": [
+        {
+          "quote": "The optimized electrolyte retained 92% of its initial capacity after 1000 cycles at 1C",
+          "passage_id": "syn07_repeat"
+        }
+      ]
+    },
+    {
+      "id": "S07b",
+      "passage": "syn07_repeat",
+      "phenomenon": "同一结果在摘要、结果、结论重复出现",
+      "statement": "The baseline electrolyte retained 64% of its initial capacity after 1000 cycles at 1C.",
+      "subject": "baseline electrolyte",
+      "predicate": "maintains",
+      "object": "capacity retention",
+      "value": 64,
+      "unit": "%",
+      "qualifiers": {
+        "cycles": "1000 cycles",
+        "current_rate": "1C",
+        "comparator": "optimized electrolyte"
+      },
+      "polarity": "positive",
+      "modality": "asserted",
+      "evidence": [
+        {
+          "quote": "while the baseline electrolyte retained 64%",
+          "passage_id": "syn07_repeat"
+        }
+      ]
+    },
+    {
+      "id": "S08a",
+      "passage": "syn08_surface_conflict",
+      "phenomenon": "不同条件下看似矛盾的结果",
+      "statement": "At 25 °C the additive increased the ionic conductivity from 0.8 to 1.6 mS cm-1.",
+      "subject": "additive",
+      "predicate": "increases",
+      "object": "ionic conductivity",
+      "value": 1.6,
+      "unit": "mS cm-1",
+      "qualifiers": {
+        "temperature": "25 °C",
+        "baseline": "0.8 mS cm-1"
+      },
+      "polarity": "positive",
+      "modality": "asserted",
+      "evidence": [
+        {
+          "quote": "At 25 °C the additive increased the ionic conductivity from 0.8 to 1.6 mS cm-1",
+          "passage_id": "syn08_surface_conflict"
+        }
+      ]
+    },
+    {
+      "id": "S08b",
+      "passage": "syn08_surface_conflict",
+      "phenomenon": "不同条件下看似矛盾的结果",
+      "statement": "At 60 °C the additive slightly decreased the ionic conductivity from 4.2 to 3.9 mS cm-1.",
+      "subject": "additive",
+      "predicate": "decreases",
+      "object": "ionic conductivity",
+      "value": 3.9,
+      "unit": "mS cm-1",
+      "qualifiers": {
+        "temperature": "60 °C",
+        "baseline": "4.2 mS cm-1"
+      },
+      "polarity": "negative",
+      "modality": "asserted",
+      "evidence": [
+        {
+          "quote": "At 60 °C, however, the additive slightly decreased the conductivity from 4.2 to 3.9 mS cm-1",
+          "passage_id": "syn08_surface_conflict"
+        }
+      ]
+    },
+    {
+      "id": "S09a",
+      "passage": "syn09_attribution",
+      "phenomenon": "论文引用他人结论",
+      "statement": "In our experiments, a 3 nm carbon coating raised the rate capability by 8%.",
+      "subject": "3 nm carbon coating",
+      "predicate": "increases",
+      "object": "rate capability",
+      "value": 8,
+      "unit": "%",
+      "qualifiers": {
+        "coating_thickness": "3 nm"
+      },
+      "polarity": "positive",
+      "modality": "asserted",
+      "evidence": [
+        {
+          "quote": "In our experiments, a 3 nm coating raised the rate capability by only 8%",
+          "passage_id": "syn09_attribution"
+        }
+      ]
+    },
+    {
+      "id": "S09b",
+      "passage": "syn09_attribution",
+      "phenomenon": "论文引用他人结论",
+      "statement": "Thicker carbon coatings reduced the rate capability.",
+      "subject": "thicker carbon coatings",
+      "predicate": "decreases",
+      "object": "rate capability",
+      "value": null,
+      "unit": null,
+      "qualifiers": {},
+      "polarity": "negative",
+      "modality": "asserted",
+      "evidence": [
+        {
+          "quote": "thicker coatings reduced it",
+          "passage_id": "syn09_attribution"
+        }
+      ]
+    },
+    {
+      "id": "S10a",
+      "passage": "syn10_missing_metadata",
+      "phenomenon": "原文缺少部分来源信息",
+      "statement": "The sample exhibited a hardness of 412 HV after aging for 24 h at 180 °C.",
+      "subject": "aged sample",
+      "predicate": "has_value",
+      "object": "hardness",
+      "value": 412,
+      "unit": "HV",
+      "qualifiers": {
+        "time": "24 h",
+        "temperature": "180 °C"
+      },
+      "polarity": "positive",
+      "modality": "asserted",
+      "evidence": [
+        {
+          "quote": "The sample exhibited a hardness of 412 HV after aging for 24 h at 180 °C.",
+          "passage_id": "syn10_missing_metadata"
+        }
+      ]
+    }
+  ]
+}
