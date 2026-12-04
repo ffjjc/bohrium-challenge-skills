@@ -1,0 +1,458 @@
+{
+  "schema": "scitrans/terms-seed/v1",
+  "description": "Seed glossary scanned in order; a user glossary always wins over it.",
+  "source_format": "source<TAB>target<TAB>field (converted from terms_seed.tsv)",
+  "columns": [
+    "source",
+    "target",
+    "field"
+  ],
+  "count": 89,
+  "terms": [
+    {
+      "source": "abstract",
+      "target": "摘要",
+      "field": "general"
+    },
+    {
+      "source": "introduction",
+      "target": "引言",
+      "field": "general"
+    },
+    {
+      "source": "related work",
+      "target": "相关工作",
+      "field": "general"
+    },
+    {
+      "source": "method",
+      "target": "方法",
+      "field": "general"
+    },
+    {
+      "source": "experiment",
+      "target": "实验",
+      "field": "general"
+    },
+    {
+      "source": "result",
+      "target": "结果",
+      "field": "general"
+    },
+    {
+      "source": "discussion",
+      "target": "讨论",
+      "field": "general"
+    },
+    {
+      "source": "conclusion",
+      "target": "结论",
+      "field": "general"
+    },
+    {
+      "source": "dataset",
+      "target": "数据集",
+      "field": "general"
+    },
+    {
+      "source": "baseline",
+      "target": "基线",
+      "field": "general"
+    },
+    {
+      "source": "accuracy",
+      "target": "准确率",
+      "field": "general"
+    },
+    {
+      "source": "precision",
+      "target": "精确率",
+      "field": "general"
+    },
+    {
+      "source": "recall",
+      "target": "召回率",
+      "field": "general"
+    },
+    {
+      "source": "loss function",
+      "target": "损失函数",
+      "field": "machine learning"
+    },
+    {
+      "source": "gradient",
+      "target": "梯度",
+      "field": "machine learning"
+    },
+    {
+      "source": "hyperparameter",
+      "target": "超参数",
+      "field": "machine learning"
+    },
+    {
+      "source": "ablation study",
+      "target": "消融实验",
+      "field": "machine learning"
+    },
+    {
+      "source": "architecture",
+      "target": "架构",
+      "field": "machine learning"
+    },
+    {
+      "source": "encoder",
+      "target": "编码器",
+      "field": "machine learning"
+    },
+    {
+      "source": "decoder",
+      "target": "解码器",
+      "field": "machine learning"
+    },
+    {
+      "source": "attention",
+      "target": "注意力",
+      "field": "machine learning"
+    },
+    {
+      "source": "attention mechanism",
+      "target": "注意力机制",
+      "field": "machine learning"
+    },
+    {
+      "source": "sequence",
+      "target": "序列",
+      "field": "machine learning"
+    },
+    {
+      "source": "token",
+      "target": "词元",
+      "field": "machine learning"
+    },
+    {
+      "source": "corpus",
+      "target": "语料库",
+      "field": "linguistics"
+    },
+    {
+      "source": "annotation",
+      "target": "标注",
+      "field": "linguistics"
+    },
+    {
+      "source": "evaluation",
+      "target": "评估",
+      "field": "general"
+    },
+    {
+      "source": "benchmark",
+      "target": "基准",
+      "field": "general"
+    },
+    {
+      "source": "inference",
+      "target": "推理",
+      "field": "machine learning"
+    },
+    {
+      "source": "training",
+      "target": "训练",
+      "field": "machine learning"
+    },
+    {
+      "source": "validation",
+      "target": "验证",
+      "field": "general"
+    },
+    {
+      "source": "overfitting",
+      "target": "过拟合",
+      "field": "machine learning"
+    },
+    {
+      "source": "generalization",
+      "target": "泛化",
+      "field": "machine learning"
+    },
+    {
+      "source": "correlation",
+      "target": "相关性",
+      "field": "statistics"
+    },
+    {
+      "source": "significance",
+      "target": "显著性",
+      "field": "statistics"
+    },
+    {
+      "source": "hypothesis",
+      "target": "假设",
+      "field": "general"
+    },
+    {
+      "source": "sample",
+      "target": "样本",
+      "field": "general"
+    },
+    {
+      "source": "control group",
+      "target": "对照组",
+      "field": "clinical"
+    },
+    {
+      "source": "treatment group",
+      "target": "治疗组",
+      "field": "clinical"
+    },
+    {
+      "source": "randomized controlled trial",
+      "target": "随机对照试验",
+      "field": "clinical"
+    },
+    {
+      "source": "placebo",
+      "target": "安慰剂",
+      "field": "clinical"
+    },
+    {
+      "source": "dose",
+      "target": "剂量",
+      "field": "pharmacology"
+    },
+    {
+      "source": "concentration",
+      "target": "浓度",
+      "field": "chemistry"
+    },
+    {
+      "source": "incubation",
+      "target": "孵育",
+      "field": "biology"
+    },
+    {
+      "source": "buffer",
+      "target": "缓冲液",
+      "field": "biology"
+    },
+    {
+      "source": "antibody",
+      "target": "抗体",
+      "field": "biology"
+    },
+    {
+      "source": "protein",
+      "target": "蛋白质",
+      "field": "biology"
+    },
+    {
+      "source": "gene expression",
+      "target": "基因表达",
+      "field": "biology"
+    },
+    {
+      "source": "cell line",
+      "target": "细胞系",
+      "field": "biology"
+    },
+    {
+      "source": "in vitro",
+      "target": "体外",
+      "field": "biology"
+    },
+    {
+      "source": "in vivo",
+      "target": "体内",
+      "field": "biology"
+    },
+    {
+      "source": "statistical analysis",
+      "target": "统计分析",
+      "field": "statistics"
+    },
+    {
+      "source": "confidence interval",
+      "target": "置信区间",
+      "field": "statistics"
+    },
+    {
+      "source": "standard deviation",
+      "target": "标准差",
+      "field": "statistics"
+    },
+    {
+      "source": "mean",
+      "target": "均值",
+      "field": "statistics"
+    },
+    {
+      "source": "median",
+      "target": "中位数",
+      "field": "statistics"
+    },
+    {
+      "source": "regression",
+      "target": "回归",
+      "field": "statistics"
+    },
+    {
+      "source": "classification",
+      "target": "分类",
+      "field": "machine learning"
+    },
+    {
+      "source": "clustering",
+      "target": "聚类",
+      "field": "machine learning"
+    },
+    {
+      "source": "neural network",
+      "target": "神经网络",
+      "field": "machine learning"
+    },
+    {
+      "source": "convolution",
+      "target": "卷积",
+      "field": "machine learning"
+    },
+    {
+      "source": "recurrent",
+      "target": "循环",
+      "field": "machine learning"
+    },
+    {
+      "source": "embedding",
+      "target": "嵌入",
+      "field": "machine learning"
+    },
+    {
+      "source": "parameter",
+      "target": "参数",
+      "field": "general"
+    },
+    {
+      "source": "optimization",
+      "target": "优化",
+      "field": "general"
+    },
+    {
+      "source": "objective function",
+      "target": "目标函数",
+      "field": "optimization"
+    },
+    {
+      "source": "convergence",
+      "target": "收敛",
+      "field": "optimization"
+    },
+    {
+      "source": "noise",
+      "target": "噪声",
+      "field": "general"
+    },
+    {
+      "source": "robustness",
+      "target": "鲁棒性",
+      "field": "general"
+    },
+    {
+      "source": "transfer learning",
+      "target": "迁移学习",
+      "field": "machine learning"
+    },
+    {
+      "source": "fine-tuning",
+      "target": "微调",
+      "field": "machine learning"
+    },
+    {
+      "source": "pre-training",
+      "target": "预训练",
+      "field": "machine learning"
+    },
+    {
+      "source": "zero-shot",
+      "target": "零样本",
+      "field": "machine learning"
+    },
+    {
+      "source": "few-shot",
+      "target": "少样本",
+      "field": "machine learning"
+    },
+    {
+      "source": "ground truth",
+      "target": "真值",
+      "field": "general"
+    },
+    {
+      "source": "inter-annotator agreement",
+      "target": "标注者间一致性",
+      "field": "linguistics"
+    },
+    {
+      "source": "causation",
+      "target": "因果关系",
+      "field": "statistics"
+    },
+    {
+      "source": "correlation coefficient",
+      "target": "相关系数",
+      "field": "statistics"
+    },
+    {
+      "source": "p-value",
+      "target": "p 值",
+      "field": "statistics"
+    },
+    {
+      "source": "effect size",
+      "target": "效应量",
+      "field": "statistics"
+    },
+    {
+      "source": "replication",
+      "target": "重复实验",
+      "field": "general"
+    },
+    {
+      "source": "limitation",
+      "target": "局限",
+      "field": "general"
+    },
+    {
+      "source": "future work",
+      "target": "未来工作",
+      "field": "general"
+    },
+    {
+      "source": "supplementary material",
+      "target": "补充材料",
+      "field": "general"
+    },
+    {
+      "source": "figure caption",
+      "target": "图注",
+      "field": "general"
+    },
+    {
+      "source": "table",
+      "target": "表格",
+      "field": "general"
+    },
+    {
+      "source": "equation",
+      "target": "公式",
+      "field": "general"
+    },
+    {
+      "source": "reference",
+      "target": "参考文献",
+      "field": "general"
+    },
+    {
+      "source": "appendix",
+      "target": "附录",
+      "field": "general"
+    }
+  ]
+}

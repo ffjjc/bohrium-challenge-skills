@@ -1,0 +1,270 @@
+{
+  "schema": "scitrans/v1",
+  "generator": "sci_trans/2.1.0",
+  "case_id": "example-001",
+  "status": "success",
+  "target_language": "zh",
+  "source": {
+    "path": "passage.txt",
+    "kind": "txt",
+    "sha256": "57208ff9d60be2a1b96aab7d863ba4494d0cc977411e103384b9ee15c4df2857",
+    "segments": 3
+  },
+  "translation": {
+    "segments": [
+      {
+        "sid": "B001.S01",
+        "index": 1,
+        "section": "",
+        "page": 1,
+        "btype": "para",
+        "locator": "p1 | - | B001.S01",
+        "source": "The proposed catalyst reduces the activation energy by 12.6% relative to the benchmark [7].",
+        "target": "与基准催化剂 [7] 相比，所提出的催化剂使活化能降低了 12.6%。",
+        "status": "translated",
+        "evidence": {
+          "page": 1,
+          "section": "",
+          "btype": "para",
+          "locator": "p1 | - | B001.S01",
+          "source_sha256": "32bc498e12e04935"
+        },
+        "alignment": {
+          "source_sentences": 1,
+          "target_sentences": 1
+        }
+      },
+      {
+        "sid": "B001.S02",
+        "index": 2,
+        "section": "",
+        "page": 1,
+        "btype": "para",
+        "locator": "p1 | - | B001.S02",
+        "source": "Under humid conditions, the sample may degrade, which limits long-term operation.",
+        "target": "在潮湿条件下样品可能发生降解，从而限制其长期运行。",
+        "status": "translated",
+        "evidence": {
+          "page": 1,
+          "section": "",
+          "btype": "para",
+          "locator": "p1 | - | B001.S02",
+          "source_sha256": "6d85c00f20316c35"
+        },
+        "alignment": {
+          "source_sentences": 1,
+          "target_sentences": 1
+        }
+      },
+      {
+        "sid": "B001.S03",
+        "index": 3,
+        "section": "",
+        "page": 1,
+        "btype": "para",
+        "locator": "p1 | - | B001.S03",
+        "source": "We therefore recommend sealing the reactor before storage.",
+        "target": "因此我们建议在储存前对反应器进行密封。",
+        "status": "translated",
+        "evidence": {
+          "page": 1,
+          "section": "",
+          "btype": "para",
+          "locator": "p1 | - | B001.S03",
+          "source_sha256": "393caab555303fd9"
+        },
+        "alignment": {
+          "source_sentences": 1,
+          "target_sentences": 1
+        }
+      }
+    ],
+    "text": "与基准催化剂 [7] 相比，所提出的催化剂使活化能降低了 12.6%。\n\n在潮湿条件下样品可能发生降解，从而限制其长期运行。\n\n因此我们建议在储存前对反应器进行密封。"
+  },
+  "segments": [
+    {
+      "sid": "B001.S01",
+      "index": 1,
+      "section": "",
+      "page": 1,
+      "btype": "para",
+      "locator": "p1 | - | B001.S01",
+      "source": "The proposed catalyst reduces the activation energy by 12.6% relative to the benchmark [7].",
+      "target": "与基准催化剂 [7] 相比，所提出的催化剂使活化能降低了 12.6%。",
+      "status": "translated",
+      "evidence": {
+        "page": 1,
+        "section": "",
+        "btype": "para",
+        "locator": "p1 | - | B001.S01",
+        "source_sha256": "32bc498e12e04935"
+      },
+      "alignment": {
+        "source_sentences": 1,
+        "target_sentences": 1
+      }
+    },
+    {
+      "sid": "B001.S02",
+      "index": 2,
+      "section": "",
+      "page": 1,
+      "btype": "para",
+      "locator": "p1 | - | B001.S02",
+      "source": "Under humid conditions, the sample may degrade, which limits long-term operation.",
+      "target": "在潮湿条件下样品可能发生降解，从而限制其长期运行。",
+      "status": "translated",
+      "evidence": {
+        "page": 1,
+        "section": "",
+        "btype": "para",
+        "locator": "p1 | - | B001.S02",
+        "source_sha256": "6d85c00f20316c35"
+      },
+      "alignment": {
+        "source_sentences": 1,
+        "target_sentences": 1
+      }
+    },
+    {
+      "sid": "B001.S03",
+      "index": 3,
+      "section": "",
+      "page": 1,
+      "btype": "para",
+      "locator": "p1 | - | B001.S03",
+      "source": "We therefore recommend sealing the reactor before storage.",
+      "target": "因此我们建议在储存前对反应器进行密封。",
+      "status": "translated",
+      "evidence": {
+        "page": 1,
+        "section": "",
+        "btype": "para",
+        "locator": "p1 | - | B001.S03",
+        "source_sha256": "393caab555303fd9"
+      },
+      "alignment": {
+        "source_sentences": 1,
+        "target_sentences": 1
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "source": "activation energy",
+      "target": "活化能",
+      "keep_en": false,
+      "first_sid": "B001.S01",
+      "sids": [
+        "B001.S01"
+      ],
+      "basis": "用户词表",
+      "rendered": "活化能",
+      "rendered_sids": [
+        "B001.S01"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source": "benchmark",
+      "target": "基准",
+      "keep_en": false,
+      "first_sid": "B001.S01",
+      "sids": [
+        "B001.S01"
+      ],
+      "basis": "种子表",
+      "rendered": "基准",
+      "rendered_sids": [
+        "B001.S01"
+      ],
+      "occurrences": 1
+    },
+    {
+      "source": "sample",
+      "target": "样本",
+      "keep_en": false,
+      "first_sid": "B001.S02",
+      "sids": [
+        "B001.S02"
+      ],
+      "basis": "种子表",
+      "rendered": "",
+      "rendered_sids": [],
+      "occurrences": 1
+    }
+  ],
+  "coverage": {
+    "segments": 3,
+    "translated": 3,
+    "verbatim": 0,
+    "missing": 0,
+    "translated_ratio": 1.0
+  },
+  "checks": {
+    "hard": 0,
+    "soft": 0,
+    "rules": []
+  },
+  "quality": {
+    "hard": 0,
+    "soft": 0,
+    "findings_by_rule": {},
+    "coverage_ok": true,
+    "terms_locked": 3,
+    "terms_rendered": 2
+  },
+  "uncertainties": [],
+  "artifacts": {
+    "bilingual": "bilingual.md",
+    "glossary": "glossary.tsv",
+    "qa_ledger": "qa_ledger.json",
+    "quality_report": "quality_report.md",
+    "translation": "translation.md"
+  },
+  "_contract_report": {
+    "mode": "mapped",
+    "filled": [
+      {
+        "contract_key": "case_id",
+        "from": "case_id"
+      },
+      {
+        "contract_key": "status",
+        "from": "status"
+      },
+      {
+        "contract_key": "translation",
+        "from": "translation"
+      },
+      {
+        "contract_key": "glossary",
+        "from": "glossary"
+      },
+      {
+        "contract_key": "uncertainties",
+        "from": "uncertainties"
+      }
+    ],
+    "missing": [],
+    "extra": [
+      "schema",
+      "generator",
+      "target_language",
+      "source",
+      "segments",
+      "coverage",
+      "checks",
+      "quality",
+      "artifacts"
+    ],
+    "contract_keys": [
+      "case_id",
+      "status",
+      "translation",
+      "glossary",
+      "uncertainties"
+    ]
+  },
+  "_example_note": "示意输出，由 examples/ 中的三句样例实际运行 prepare-check-assemble 生成，不是任何正式案例的结果。"
+}

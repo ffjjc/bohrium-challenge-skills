@@ -1,0 +1,16 @@
+{
+  "case_id": "example-001",
+  "task": "Translate the attached passage into Chinese. Keep numbers, units and citations unchanged.",
+  "source": "passage.txt",
+  "target_language": "zh",
+  "glossary": [
+    {"source": "activation energy", "target": "活化能"}
+  ],
+  "output_contract": {
+    "case_id": "string",
+    "status": "success|partial|blocked",
+    "translation": "object",
+    "glossary": "array",
+    "uncertainties": "array"
+  }
+}
