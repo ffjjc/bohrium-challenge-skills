@@ -1,0 +1,290 @@
+{
+ "schema": "sciplish/register-lexicon/v1",
+ "note": "category: informal | promotional | absolute | vague",
+ "entries": [
+  {
+   "phrase": "a lot of",
+   "category": "informal"
+  },
+  {
+   "phrase": "lots of",
+   "category": "informal"
+  },
+  {
+   "phrase": "quite",
+   "category": "informal"
+  },
+  {
+   "phrase": "pretty much",
+   "category": "informal"
+  },
+  {
+   "phrase": "kind of",
+   "category": "informal"
+  },
+  {
+   "phrase": "sort of",
+   "category": "informal"
+  },
+  {
+   "phrase": "huge",
+   "category": "informal"
+  },
+  {
+   "phrase": "big time",
+   "category": "informal"
+  },
+  {
+   "phrase": "get",
+   "category": "informal"
+  },
+  {
+   "phrase": "got",
+   "category": "informal"
+  },
+  {
+   "phrase": "really",
+   "category": "informal"
+  },
+  {
+   "phrase": "very",
+   "category": "informal"
+  },
+  {
+   "phrase": "obviously",
+   "category": "informal"
+  },
+  {
+   "phrase": "of course",
+   "category": "informal"
+  },
+  {
+   "phrase": "needless to say",
+   "category": "informal"
+  },
+  {
+   "phrase": "it is well known that",
+   "category": "informal"
+  },
+  {
+   "phrase": "groundbreaking",
+   "category": "promotional"
+  },
+  {
+   "phrase": "revolutionary",
+   "category": "promotional"
+  },
+  {
+   "phrase": "unprecedented",
+   "category": "promotional"
+  },
+  {
+   "phrase": "cutting-edge",
+   "category": "promotional"
+  },
+  {
+   "phrase": "state-of-the-art",
+   "category": "promotional"
+  },
+  {
+   "phrase": "world-class",
+   "category": "promotional"
+  },
+  {
+   "phrase": "novel",
+   "category": "promotional"
+  },
+  {
+   "phrase": "remarkable",
+   "category": "promotional"
+  },
+  {
+   "phrase": "excellent",
+   "category": "promotional"
+  },
+  {
+   "phrase": "perfect",
+   "category": "promotional"
+  },
+  {
+   "phrase": "best",
+   "category": "promotional"
+  },
+  {
+   "phrase": "first-ever",
+   "category": "promotional"
+  },
+  {
+   "phrase": "always",
+   "category": "absolute"
+  },
+  {
+   "phrase": "never",
+   "category": "absolute"
+  },
+  {
+   "phrase": "completely",
+   "category": "absolute"
+  },
+  {
+   "phrase": "totally",
+   "category": "absolute"
+  },
+  {
+   "phrase": "entirely",
+   "category": "absolute"
+  },
+  {
+   "phrase": "undoubtedly",
+   "category": "absolute"
+  },
+  {
+   "phrase": "definitely",
+   "category": "absolute"
+  },
+  {
+   "phrase": "certainly",
+   "category": "absolute"
+  },
+  {
+   "phrase": "without doubt",
+   "category": "absolute"
+  },
+  {
+   "phrase": "proves",
+   "category": "absolute"
+  },
+  {
+   "phrase": "conclusively",
+   "category": "absolute"
+  },
+  {
+   "phrase": "some",
+   "category": "vague"
+  },
+  {
+   "phrase": "several",
+   "category": "vague"
+  },
+  {
+   "phrase": "a number of",
+   "category": "vague"
+  },
+  {
+   "phrase": "recently",
+   "category": "vague"
+  },
+  {
+   "phrase": "etc.",
+   "category": "vague"
+  },
+  {
+   "phrase": "and so on",
+   "category": "vague"
+  },
+  {
+   "phrase": "非常",
+   "category": "informal"
+  },
+  {
+   "phrase": "十分",
+   "category": "informal"
+  },
+  {
+   "phrase": "相当",
+   "category": "informal"
+  },
+  {
+   "phrase": "众所周知",
+   "category": "informal"
+  },
+  {
+   "phrase": "显而易见",
+   "category": "informal"
+  },
+  {
+   "phrase": "毋庸置疑",
+   "category": "absolute"
+  },
+  {
+   "phrase": "完全",
+   "category": "absolute"
+  },
+  {
+   "phrase": "总是",
+   "category": "absolute"
+  },
+  {
+   "phrase": "从不",
+   "category": "absolute"
+  },
+  {
+   "phrase": "毫无疑问",
+   "category": "absolute"
+  },
+  {
+   "phrase": "重大突破",
+   "category": "promotional"
+  },
+  {
+   "phrase": "国际领先",
+   "category": "promotional"
+  },
+  {
+   "phrase": "填补空白",
+   "category": "promotional"
+  },
+  {
+   "phrase": "一些",
+   "category": "vague"
+  },
+  {
+   "phrase": "若干",
+   "category": "vague"
+  },
+  {
+   "phrase": "近年来",
+   "category": "vague"
+  },
+  {
+   "phrase": "等等",
+   "category": "vague"
+  },
+  {
+   "phrase": "it is well known that",
+   "category": "informal"
+  },
+  {
+   "phrase": "plays an important role",
+   "category": "informal"
+  },
+  {
+   "phrase": "play an important role",
+   "category": "informal"
+  },
+  {
+   "phrase": "plays a key role",
+   "category": "informal"
+  },
+  {
+   "phrase": "plays a critical role",
+   "category": "informal"
+  },
+  {
+   "phrase": "provide a theoretical basis",
+   "category": "vague"
+  },
+  {
+   "phrase": "provides a theoretical basis",
+   "category": "vague"
+  },
+  {
+   "phrase": "play a role",
+   "category": "informal"
+  },
+  {
+   "phrase": "to some extent",
+   "category": "vague"
+  }
+ ]
+}
