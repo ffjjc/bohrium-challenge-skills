@@ -1,0 +1,331 @@
+{
+  "_note": "示意输出：由 examples/make_example_pdf.py 生成的合成 PDF 经本次提交的代码运行得到，不是正式测试案例结果，也不代表任何评测分数。块文本按 120 字符截断，其余字段原样保留。",
+  "case_id": null,
+  "status": "complete",
+  "pages": 2,
+  "language": "en",
+  "title": "Reading Order and Table Structure in Two-Column Pages",
+  "authors": [
+    "A. Author, B. Author, C. Author"
+  ],
+  "abstract": "Column-major reading order is the first thing a parser gets wrong on a two-column page. This example is a synthetic document: it exists only to show the interface of the parser, not to report a measurement.",
+  "sections": [
+    {
+      "title": "Abstract",
+      "level": 1,
+      "page": 1
+    },
+    {
+      "title": "1 Layout",
+      "level": 1,
+      "page": 1
+    },
+    {
+      "title": "2 Method",
+      "level": 1,
+      "page": 2
+    },
+    {
+      "title": "2.1 Columns",
+      "level": 2,
+      "page": 2
+    }
+  ],
+  "blocks": [
+    {
+      "id": "p01-b001",
+      "page": 1,
+      "type": "title",
+      "level": 0,
+      "bbox": [
+        72.0,
+        59.79,
+        509.44,
+        75.52
+      ],
+      "text": "Reading Order and Table Structure in Two-Column Pages"
+    },
+    {
+      "id": "p01-b002",
+      "page": 1,
+      "type": "authors",
+      "level": 0,
+      "bbox": [
+        72.0,
+        92.82,
+        208.74,
+        102.07
+      ],
+      "text": "A. Author, B. Author, C. Author"
+    },
+    {
+      "id": "p01-b003",
+      "page": 1,
+      "type": "affiliation",
+      "level": 0,
+      "bbox": [
+        72.0,
+        107.54,
+        309.58,
+        115.86
+      ],
+      "text": "Department of Mechanical Engineering, Example University"
+    },
+    {
+      "id": "p01-b004",
+      "page": 1,
+      "type": "heading",
+      "level": 1,
+      "bbox": [
+        72.0,
+        135.54,
+        105.01,
+        143.86
+      ],
+      "text": "Abstract"
+    },
+    {
+      "id": "p01-b005",
+      "page": 1,
+      "type": "abstract",
+      "level": 0,
+      "bbox": [
+        72.0,
+        149.54,
+        359.61,
+        180.36
+      ],
+      "text": "Column-major reading order is the first thing a parser gets wrong on a two-column page. This example is a synthetic docu"
+    },
+    {
+      "id": "p01-b006",
+      "page": 1,
+      "type": "heading",
+      "level": 1,
+      "bbox": [
+        72.0,
+        198.82,
+        113.14,
+        208.07
+      ],
+      "text": "1 Layout"
+    },
+    {
+      "id": "p01-b007",
+      "page": 1,
+      "type": "paragraph",
+      "level": 0,
+      "bbox": [
+        72.0,
+        215.54,
+        361.14,
+        246.36
+      ],
+      "text": "A full-width element interrupts the column flow, so the reading order has to be decided from the geometry of empty bands"
+    },
+    {
+      "id": "p01-b008",
+      "page": 1,
+      "type": "caption",
+      "level": 0,
+      "bbox": [
+        72.0,
+        274.82,
+        190.39,
+        284.07
+      ],
+      "text": "Table 1 Measured heights"
+    },
+    {
+      "id": "p01-b009",
+      "page": 1,
+      "type": "table",
+      "level": 0,
+      "bbox": [
+        78.0,
+        293.54,
+        333.01,
+        337.86
+      ],
+      "text": "sample height (pt) note body 9.6 two columns heading 11.2 numbered"
+    },
+    {
+      "id": "p02-b001",
+      "page": 2,
+      "type": "paragraph",
+      "level": 0,
+      "bbox": [
+        56.0,
+        75.54,
+        191.06,
+        95.11
+      ],
+      "text": "The left column continues the argument from the previous page."
+    },
+    {
+      "id": "p02-b002",
+      "page": 2,
+      "type": "paragraph",
+      "level": 0,
+      "bbox": [
+        56.0,
+        98.04,
+        182.57,
+        228.86
+      ],
+      "text": "Each line is set to a fixed measure, so the gutter between the columns is empty for the whole height of the page. A pars"
+    },
+    {
+      "id": "p02-b003",
+      "page": 2,
+      "type": "heading",
+      "level": 1,
+      "bbox": [
+        310.0,
+        75.54,
+        350.02,
+        83.86
+      ],
+      "text": "2 Method"
+    },
+    {
+      "id": "p02-b004",
+      "page": 2,
+      "type": "paragraph",
+      "level": 0,
+      "bbox": [
+        310.0,
+        86.79,
+        439.56,
+        173.86
+      ],
+      "text": "The right column starts with a numbered heading that sits level with body text on the left. Its position is a property o"
+    },
+    {
+      "id": "p02-b005",
+      "page": 2,
+      "type": "heading",
+      "level": 2,
+      "bbox": [
+        310.0,
+        174.82,
+        368.91,
+        184.07
+      ],
+      "text": "2.1 Columns"
+    },
+    {
+      "id": "p02-b006",
+      "page": 2,
+      "type": "paragraph",
+      "level": 0,
+      "bbox": [
+        310.0,
+        191.54,
+        438.07,
+        244.86
+      ],
+      "text": "A vertical cut is taken only where the band is empty for every line of the region, which is why the heading above keeps "
+    }
+  ],
+  "tables": [
+    {
+      "id": "T1",
+      "page": 1,
+      "rows": 3,
+      "cols": 3,
+      "method": "ruled",
+      "cells": [
+        {
+          "r": 0,
+          "c": 0,
+          "text": "sample"
+        },
+        {
+          "r": 0,
+          "c": 1,
+          "text": "height (pt)"
+        },
+        {
+          "r": 0,
+          "c": 2,
+          "text": "note"
+        },
+        {
+          "r": 1,
+          "c": 0,
+          "text": "body"
+        },
+        {
+          "r": 1,
+          "c": 1,
+          "text": "9.6"
+        },
+        {
+          "r": 1,
+          "c": 2,
+          "text": "two columns"
+        },
+        {
+          "r": 2,
+          "c": 0,
+          "text": "heading"
+        },
+        {
+          "r": 2,
+          "c": 1,
+          "text": "11.2"
+        },
+        {
+          "r": 2,
+          "c": 2,
+          "text": "numbered"
+        }
+      ]
+    }
+  ],
+  "equations": [],
+  "quality": {
+    "score": 0.9889,
+    "components": {
+      "text_agreement": 0.9722,
+      "evidence_validity": 1.0,
+      "duplicate_penalty": 0.0,
+      "order_penalty": 0.0,
+      "unreadable_penalty": 0.0
+    }
+  },
+  "coverage": {
+    "pages_by_route": {
+      "text": 2
+    },
+    "repairs_applied": 0
+  },
+  "evidence_first_record": {
+    "block_id": "p01-b001",
+    "page": 1,
+    "type": "title",
+    "bbox": [
+      72.0,
+      59.79,
+      509.44,
+      75.52
+    ],
+    "px_bbox": [
+      150.0,
+      124.6,
+      1061.3,
+      157.3
+    ],
+    "dpi": 150,
+    "coordinate_system": "pdf_points_top_left",
+    "quote": "Reading Order and Table Structure in Two-Column Pages",
+    "method": "poppler-bbox+xycut",
+    "char_offset": 0,
+    "word_range": [
+      0,
+      7
+    ],
+    "lines": 1
+  }
+}
